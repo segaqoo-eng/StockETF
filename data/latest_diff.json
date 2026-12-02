@@ -3,12 +3,7 @@
   "as_of_baseline": "2026-12-01",
   "is_stale": false,
   "by_etf": {
-    "00982A": {
-      "added": [],
-      "removed": [],
-      "changed": []
-    },
-    "00990A": {
+    "00992A": {
       "added": [],
       "removed": [],
       "changed": []
@@ -156,29 +151,8 @@
           "shares_delta": -5000
         },
         {
-          "stock_id": "2883",
-          "stock_name": "凱基金融",
-          "shares_now": 8000,
-          "shares_prev": 9000,
-          "shares_delta": -1000
-        },
-        {
-          "stock_id": "2303",
-          "stock_name": "聯華電子",
-          "shares_now": 8000,
-          "shares_prev": 9000,
-          "shares_delta": -1000
-        },
-        {
-          "stock_id": "2880",
-          "stock_name": "華南金融",
-          "shares_now": 8090,
-          "shares_prev": 9090,
-          "shares_delta": -1000
-        },
-        {
-          "stock_id": "2884",
-          "stock_name": "玉山金融",
+          "stock_id": "2886",
+          "stock_name": "兆豐金融",
           "shares_now": 8000,
           "shares_prev": 9000,
           "shares_delta": -1000
@@ -191,8 +165,22 @@
           "shares_delta": -1000
         },
         {
-          "stock_id": "2886",
-          "stock_name": "兆豐金融",
+          "stock_id": "2883",
+          "stock_name": "凱基金融",
+          "shares_now": 8000,
+          "shares_prev": 9000,
+          "shares_delta": -1000
+        },
+        {
+          "stock_id": "5347",
+          "stock_name": "世界先進",
+          "shares_now": 8000,
+          "shares_prev": 9000,
+          "shares_delta": -1000
+        },
+        {
+          "stock_id": "2884",
+          "stock_name": "玉山金融",
           "shares_now": 8000,
           "shares_prev": 9000,
           "shares_delta": -1000
@@ -212,15 +200,27 @@
           "shares_delta": -1000
         },
         {
-          "stock_id": "5347",
-          "stock_name": "世界先進",
+          "stock_id": "2303",
+          "stock_name": "聯華電子",
           "shares_now": 8000,
           "shares_prev": 9000,
+          "shares_delta": -1000
+        },
+        {
+          "stock_id": "2880",
+          "stock_name": "華南金融",
+          "shares_now": 8090,
+          "shares_prev": 9090,
           "shares_delta": -1000
         }
       ]
     },
-    "00992A": {
+    "00980A": {
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
+    "00982A": {
       "added": [],
       "removed": [],
       "changed": []
@@ -305,8 +305,19 @@
         }
       ]
     },
-    "00980A": {
-      "added": [],
+    "00990A": {
+      "added": [
+        {
+          "stock_id": "3711",
+          "stock_name": "日月光投控",
+          "shares": 380000
+        },
+        {
+          "stock_id": "2345",
+          "stock_name": "智邦",
+          "shares": 128000
+        }
+      ],
       "removed": [],
       "changed": []
     },

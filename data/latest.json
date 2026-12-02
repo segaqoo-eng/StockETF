@@ -1170,81 +1170,81 @@
       "holdings_count": 10,
       "holdings": [
         {
-          "stock_id": "2454",
-          "stock_name": "聯發科",
-          "weight_pct": 9.25,
-          "shares": 957000,
+          "stock_id": "3105",
+          "stock_name": "穩懋",
+          "weight_pct": 9.45,
+          "shares": 7059000,
           "market": "TW"
         },
         {
-          "stock_id": "3105",
-          "stock_name": "穩懋",
-          "weight_pct": 8.81,
-          "shares": 7059000,
+          "stock_id": "2454",
+          "stock_name": "聯發科",
+          "weight_pct": 8.92,
+          "shares": 957000,
           "market": "TW"
         },
         {
           "stock_id": "2330",
           "stock_name": "台積電",
-          "weight_pct": 8.52,
+          "weight_pct": 8.82,
           "shares": 1609000,
           "market": "TW"
         },
         {
           "stock_id": "6531",
           "stock_name": "愛普*",
-          "weight_pct": 6.2,
+          "weight_pct": 6.05,
           "shares": 4637000,
           "market": "TW"
         },
         {
           "stock_id": "6139",
           "stock_name": "亞翔",
-          "weight_pct": 5.82,
+          "weight_pct": 5.76,
           "shares": 4018000,
           "market": "TW"
         },
         {
           "stock_id": "3491",
           "stock_name": "昇達科",
-          "weight_pct": 5.31,
+          "weight_pct": 5.16,
           "shares": 1330000,
           "market": "TW"
         },
         {
           "stock_id": "2383",
           "stock_name": "台光電",
-          "weight_pct": 3.56,
+          "weight_pct": 3.66,
           "shares": 369000,
           "market": "TW"
         },
         {
           "stock_id": "6223",
           "stock_name": "旺矽",
-          "weight_pct": 3.32,
+          "weight_pct": 3.29,
           "shares": 301000,
           "market": "TW"
         },
         {
           "stock_id": "3017",
           "stock_name": "奇鋐",
-          "weight_pct": 3.17,
+          "weight_pct": 3.16,
           "shares": 470000,
           "market": "TW"
         },
         {
           "stock_id": "3008",
           "stock_name": "大立光",
-          "weight_pct": 2.98,
+          "weight_pct": 2.82,
           "shares": 270000,
           "market": "TW"
         }
       ],
       "url": "https://www.capitalfund.com.tw/etf/product/detail/399/portfolio",
       "fund_meta": {
-        "nav_total": 43046691813.0,
-        "p_unit": 17.46,
-        "units_outstanding": 2465436000.0,
+        "nav_total": 42129552629.0,
+        "p_unit": 17.1,
+        "units_outstanding": 2464436000.0,
         "as_of_date": "2026-12-02"
       }
     },
@@ -1258,90 +1258,83 @@
         "含美股"
       ],
       "color": "#a78bfa",
-      "holdings_count": 36,
+      "holdings_count": 39,
       "holdings": [
         {
           "stock_id": "MSFT US",
           "stock_name": "MICROSOFT CORP",
-          "weight_pct": 6.74,
+          "weight_pct": 6.46,
           "shares": 116560,
           "market": "US"
         },
         {
           "stock_id": "GOOGL US",
           "stock_name": "ALPHABET INC-CL A",
-          "weight_pct": 5.59,
+          "weight_pct": 5.57,
           "shares": 159480,
           "market": "US"
         },
         {
           "stock_id": "META US",
           "stock_name": "META PLATFORMS INC-CLASS A",
-          "weight_pct": 4.86,
+          "weight_pct": 4.88,
           "shares": 64600,
           "market": "US"
         },
         {
           "stock_id": "AMZN US",
           "stock_name": "AMAZON.COM INC",
-          "weight_pct": 4.66,
+          "weight_pct": 4.64,
           "shares": 151860,
           "market": "US"
         },
         {
           "stock_id": "2330",
           "stock_name": "台積電",
-          "weight_pct": 4.26,
+          "weight_pct": 4.18,
           "shares": 518000,
           "market": "TW"
         },
         {
-          "stock_id": "AAPL US",
-          "stock_name": "APPLE INC",
-          "weight_pct": 3.92,
-          "shares": 93320,
+          "stock_id": "SNOW US",
+          "stock_name": "SNOWFLAKE INC",
+          "weight_pct": 3.47,
+          "shares": 99320,
+          "market": "US"
+        },
+        {
+          "stock_id": "PLTR US",
+          "stock_name": "PALANTIR TECHNOLOGIES INC-A",
+          "weight_pct": 3.21,
+          "shares": 152542,
           "market": "US"
         },
         {
           "stock_id": "CRWD US",
           "stock_name": "CROWDSTRIKE HOLDINGS INC - A",
-          "weight_pct": 3.22,
+          "weight_pct": 3.13,
           "shares": 115363,
           "market": "US"
         },
         {
-          "stock_id": "LLY US",
-          "stock_name": "ELI LILLY & CO",
-          "weight_pct": 3.21,
-          "shares": 19380,
+          "stock_id": "APP US",
+          "stock_name": "APPLOVIN CORP-CLASS A",
+          "weight_pct": 3.11,
+          "shares": 62440,
           "market": "US"
         },
         {
           "stock_id": "PANW US",
           "stock_name": "PALO ALTO NETWORKS INC",
-          "weight_pct": 3.21,
+          "weight_pct": 3.1,
           "shares": 67000,
           "market": "US"
         },
         {
           "stock_id": "NET US",
           "stock_name": "CLOUDFLARE INC - CLASS A",
-          "weight_pct": 3.12,
+          "weight_pct": 3.07,
           "shares": 79260,
-          "market": "US"
-        },
-        {
-          "stock_id": "PLTR US",
-          "stock_name": "PALANTIR TECHNOLOGIES INC-A",
-          "weight_pct": 3.05,
-          "shares": 152542,
-          "market": "US"
-        },
-        {
-          "stock_id": "APP US",
-          "stock_name": "APPLOVIN CORP-CLASS A",
-          "weight_pct": 3.03,
-          "shares": 62440,
           "market": "US"
         },
         {
@@ -1352,93 +1345,100 @@
           "market": "US"
         },
         {
-          "stock_id": "SNOW US",
-          "stock_name": "SNOWFLAKE INC",
-          "weight_pct": 2.93,
-          "shares": 84880,
+          "stock_id": "AVGO US",
+          "stock_name": "BROADCOM INC",
+          "weight_pct": 2.94,
+          "shares": 73720,
           "market": "US"
         },
         {
           "stock_id": "2454",
           "stock_name": "聯發科",
-          "weight_pct": 2.78,
+          "weight_pct": 2.84,
           "shares": 193000,
           "market": "TW"
         },
         {
-          "stock_id": "SHOP US",
-          "stock_name": "SHOPIFY INC - CLASS A",
-          "weight_pct": 2.65,
-          "shares": 162900,
+          "stock_id": "BE US",
+          "stock_name": "BLOOM ENERGY CORP- A",
+          "weight_pct": 2.8,
+          "shares": 105653,
           "market": "US"
         },
         {
           "stock_id": "U US",
           "stock_name": "UNITY SOFTWARE INC",
-          "weight_pct": 2.64,
+          "weight_pct": 2.71,
           "shares": 434100,
           "market": "US"
         },
         {
-          "stock_id": "BE US",
-          "stock_name": "BLOOM ENERGY CORP- A",
-          "weight_pct": 2.41,
-          "shares": 105653,
-          "market": "US"
-        },
-        {
-          "stock_id": "FROG US",
-          "stock_name": "JFROG LTD",
-          "weight_pct": 2.36,
-          "shares": 170308,
-          "market": "US"
-        },
-        {
-          "stock_id": "AVGO US",
-          "stock_name": "BROADCOM INC",
-          "weight_pct": 2.34,
-          "shares": 60760,
+          "stock_id": "SHOP US",
+          "stock_name": "SHOPIFY INC - CLASS A",
+          "weight_pct": 2.67,
+          "shares": 162900,
           "market": "US"
         },
         {
           "stock_id": "AMD US",
           "stock_name": "ADVANCED MICRO DEVICES",
-          "weight_pct": 2.17,
+          "weight_pct": 2.31,
           "shares": 42699,
+          "market": "US"
+        },
+        {
+          "stock_id": "FROG US",
+          "stock_name": "JFROG LTD",
+          "weight_pct": 2.24,
+          "shares": 170308,
+          "market": "US"
+        },
+        {
+          "stock_id": "LLY US",
+          "stock_name": "ELI LILLY & CO",
+          "weight_pct": 2.14,
+          "shares": 13340,
+          "market": "US"
+        },
+        {
+          "stock_id": "COHR US",
+          "stock_name": "COHERENT CORP",
+          "weight_pct": 1.97,
+          "shares": 63580,
           "market": "US"
         },
         {
           "stock_id": "3017",
           "stock_name": "奇鋐",
-          "weight_pct": 2.07,
+          "weight_pct": 1.95,
           "shares": 190000,
           "market": "TW"
         },
         {
           "stock_id": "SMTC US",
           "stock_name": "SEMTECH CORP",
-          "weight_pct": 1.87,
+          "weight_pct": 1.93,
           "shares": 153600,
           "market": "US"
         },
         {
           "stock_id": "4004 JP",
           "stock_name": "RESONAC HOLDINGS CORP",
-          "weight_pct": 1.83,
+          "weight_pct": 1.85,
           "shares": 179800,
           "market": "JP"
         },
         {
-          "stock_id": "COHR US",
-          "stock_name": "COHERENT CORP",
-          "weight_pct": 1.83,
-          "shares": 63580,
+          "stock_id": "ANET US",
+          "stock_name": "ARISTA NETWORKS INC",
+          "weight_pct": 1.79,
+          "shares": 78500,
           "market": "US"
         },
         {
           "stock_id": "6857 JP",
           "stock_name": "ADVANTEST CORP",
-          "weight_pct": 1.78,
+          "weight_pct": 1.73,
           "shares": 84800,
           "market": "JP"
         },
@@ -1450,75 +1450,96 @@
           "market": "US"
         },
         {
-          "stock_id": "ANET US",
-          "stock_name": "ARISTA NETWORKS INC",
-          "weight_pct": 1.7,
-          "shares": 78500,
-          "market": "US"
-        },
-        {
           "stock_id": "TTWO US",
           "stock_name": "TAKE-TWO INTERACTIVE SOFTWRE",
-          "weight_pct": 1.7,
+          "weight_pct": 1.69,
           "shares": 60200,
           "market": "US"
         },
         {
           "stock_id": "ALAB US",
           "stock_name": "ASTERA LABS INC",
-          "weight_pct": 1.54,
+          "weight_pct": 1.56,
           "shares": 59200,
           "market": "US"
         },
         {
           "stock_id": "MU US",
           "stock_name": "MICRON TECHNOLOGY INC",
-          "weight_pct": 1.35,
+          "weight_pct": 1.4,
           "shares": 16425,
           "market": "US"
         },
         {
           "stock_id": "6098 JP",
           "stock_name": "RECRUIT HOLDINGS CO LTD",
-          "weight_pct": 1.28,
+          "weight_pct": 1.26,
           "shares": 100200,
           "market": "JP"
         },
         {
           "stock_id": "3443",
           "stock_name": "創意",
-          "weight_pct": 1.15,
+          "weight_pct": 1.24,
           "shares": 57000,
           "market": "TW"
         },
         {
           "stock_id": "DELL US",
           "stock_name": "DELL TECHNOLOGIES -C",
-          "weight_pct": 1.0,
+          "weight_pct": 1.06,
           "shares": 25760,
           "market": "US"
         },
         {
           "stock_id": "6787 JP",
           "stock_name": "MEIKO ELECTRONICS CO LTD",
-          "weight_pct": 0.94,
+          "weight_pct": 0.92,
           "shares": 116600,
           "market": "JP"
         },
         {
+          "stock_id": "ANT US",
+          "stock_name": "ANTHROPIC PBC-CL A",
+          "weight_pct": 0.82,
+          "shares": 63300,
+          "market": "US"
+        },
+        {
+          "stock_id": "3711",
+          "stock_name": "日月光投控",
+          "weight_pct": 0.77,
+          "shares": 380000,
+          "market": "TW"
+        },
+        {
+          "stock_id": "2345",
+          "stock_name": "智邦",
+          "weight_pct": 0.75,
+          "shares": 128000,
+          "market": "TW"
+        },
+        {
+          "stock_id": "STX US",
+          "stock_name": "SEAGATE TECHNOLOGY HOLDINGS",
+          "weight_pct": 0.72,
+          "shares": 10440,
+          "market": "US"
+        },
+        {
           "stock_id": "7974 JP",
           "stock_name": "NINTENDO CO LTD",
-          "weight_pct": 0.54,
+          "weight_pct": 0.51,
           "shares": 80400,
           "market": "JP"
         }
       ],
       "url": "https://www.yuantaetfs.com/product/detail/00990A/ratio",
       "fund_meta": {
-        "as_of_date": "2026-12-01T14:04:51",
-        "nav_total": 27751176242.0,
-        "units_outstanding": 2191522000.0,
-        "p_unit": 12.66
+        "as_of_date": "2026-12-02T14:04:57",
+        "nav_total": 28257340892.0,
+        "units_outstanding": 2185522000.0,
+        "p_unit": 12.93
       }
     },
     {
@@ -1905,28 +1926,28 @@
         {
           "stock_id": "3665",
           "stock_name": "貿聯-KY",
-          "weight_pct": 7.16,
+          "weight_pct": 6.84,
           "shares": 1731000,
           "market": "TW"
         },
         {
           "stock_id": "2330",
           "stock_name": "台積電",
-          "weight_pct": 6.44,
+          "weight_pct": 6.71,
           "shares": 1246000,
           "market": "TW"
         },
         {
           "stock_id": "3017",
           "stock_name": "奇鋐",
-          "weight_pct": 6.05,
+          "weight_pct": 6.08,
           "shares": 921000,
           "market": "TW"
         },
         {
           "stock_id": "2383",
           "stock_name": "台光電",
-          "weight_pct": 5.74,
+          "weight_pct": 5.95,
           "shares": 610000,
           "market": "TW"
         },
@@ -1940,43 +1961,43 @@
         {
           "stock_id": "2345",
           "stock_name": "智邦",
-          "weight_pct": 5.07,
+          "weight_pct": 5.04,
           "shares": 1355000,
-          "market": "TW"
-        },
-        {
-          "stock_id": "3008",
-          "stock_name": "大立光",
-          "weight_pct": 4.46,
-          "shares": 414000,
           "market": "TW"
         },
         {
           "stock_id": "8996",
           "stock_name": "高力",
-          "weight_pct": 4.38,
+          "weight_pct": 4.96,
           "shares": 1743000,
+          "market": "TW"
+        },
+        {
+          "stock_id": "3008",
+          "stock_name": "大立光",
+          "weight_pct": 4.25,
+          "shares": 414000,
           "market": "TW"
         },
         {
           "stock_id": "2059",
           "stock_name": "川湖",
-          "weight_pct": 4.3,
+          "weight_pct": 4.04,
           "shares": 242000,
           "market": "TW"
         },
         {
           "stock_id": "6223",
           "stock_name": "旺矽",
-          "weight_pct": 3.92,
+          "weight_pct": 3.9,
           "shares": 364000,
           "market": "TW"
         }
       ],
       "url": "https://www.capitalfund.com.tw/etf/product/detail/500/portfolio",
       "fund_meta": {
-        "nav_total": 44128858200.0,
-        "p_unit": 13.73,
+        "nav_total": 42880307787.0,
+        "p_unit": 13.34,
         "units_outstanding": 3214455000.0,
         "as_of_date": "2026-12-02"
       }
@@ -2015,17 +2036,17 @@
         },
         {
           "etf": "00982A",
-          "weight_pct": 8.52,
+          "weight_pct": 8.82,
           "shares": 1609000
         },
         {
           "etf": "00992A",
-          "weight_pct": 6.44,
+          "weight_pct": 6.71,
           "shares": 1246000
         },
         {
           "etf": "00990A",
-          "weight_pct": 4.26,
+          "weight_pct": 4.18,
           "shares": 518000
         }
       ]
@@ -2052,12 +2073,12 @@
         },
         {
           "etf": "00992A",
-          "weight_pct": 6.05,
+          "weight_pct": 6.08,
           "shares": 921000
         },
         {
           "etf": "00982A",
-          "weight_pct": 3.17,
+          "weight_pct": 3.16,
           "shares": 470000
         },
         {
@@ -2067,7 +2088,7 @@
         },
         {
           "etf": "00990A",
-          "weight_pct": 2.07,
+          "weight_pct": 1.95,
           "shares": 190000
         },
         {
@@ -2088,14 +2109,14 @@
       ],
       "held_by": [
         {
-          "etf": "00982A",
-          "weight_pct": 9.25,
-          "shares": 957000
-        },
-        {
           "etf": "00981A",
           "weight_pct": 9.2,
           "shares": 6576000
+        },
+        {
+          "etf": "00982A",
+          "weight_pct": 8.92,
+          "shares": 957000
         },
         {
           "etf": "00991A",
@@ -2114,8 +2135,50 @@
         },
         {
           "etf": "00990A",
-          "weight_pct": 2.78,
+          "weight_pct": 2.84,
           "shares": 193000
+        }
+      ]
+    },
+    {
+      "stock_id": "2345",
+      "stock_name": "智邦",
+      "industry": "通信網路業",
+      "tags": [
+        "AI",
+        "網通",
+        "伺服器"
+      ],
+      "held_by": [
+        {
+          "etf": "00992A",
+          "weight_pct": 5.04,
+          "shares": 1355000
+        },
+        {
+          "etf": "00981A",
+          "weight_pct": 4.47,
+          "shares": 8056000
+        },
+        {
+          "etf": "00991A",
+          "weight_pct": 2.139,
+          "shares": 870000
+        },
+        {
+          "etf": "00980A",
+          "weight_pct": 1.0,
+          "shares": 100000
+        },
+        {
+          "etf": "0050",
+          "weight_pct": 0.87,
+          "shares": 13700297
+        },
+        {
+          "etf": "00990A",
+          "weight_pct": 0.75,
+          "shares": 128000
         }
       ]
     },
@@ -2127,12 +2190,12 @@
       "held_by": [
         {
           "etf": "00992A",
-          "weight_pct": 4.46,
+          "weight_pct": 4.25,
           "shares": 414000
         },
         {
           "etf": "00982A",
-          "weight_pct": 2.98,
+          "weight_pct": 2.82,
           "shares": 270000
         },
         {
@@ -2179,7 +2242,7 @@
         },
         {
           "etf": "00992A",
-          "weight_pct": 5.74,
+          "weight_pct": 5.95,
           "shares": 610000
         },
         {
@@ -2189,7 +2252,7 @@
         },
         {
           "etf": "00982A",
-          "weight_pct": 3.56,
+          "weight_pct": 3.66,
           "shares": 369000
         }
       ]
@@ -2202,7 +2265,7 @@
       "held_by": [
         {
           "etf": "00992A",
-          "weight_pct": 7.16,
+          "weight_pct": 6.84,
           "shares": 1731000
         },
         {
@@ -2264,39 +2327,38 @@
       ]
     },
     {
-      "stock_id": "2345",
-      "stock_name": "智邦",
-      "industry": "通信網路業",
+      "stock_id": "3711",
+      "stock_name": "日月光投控",
+      "industry": "半導體業",
       "tags": [
-        "AI",
-        "網通",
-        "伺服器"
+        "封裝測試",
+        "AI"
       ],
       "held_by": [
         {
-          "etf": "00992A",
-          "weight_pct": 5.07,
-          "shares": 1355000
-        },
-        {
           "etf": "00981A",
-          "weight_pct": 4.47,
-          "shares": 8056000
+          "weight_pct": 4.91,
+          "shares": 25561000
         },
         {
           "etf": "00991A",
-          "weight_pct": 2.139,
-          "shares": 870000
+          "weight_pct": 4.085,
+          "shares": 4800000
         },
         {
           "etf": "00980A",
-          "weight_pct": 1.0,
-          "shares": 100000
+          "weight_pct": 2.54,
+          "shares": 771000
         },
         {
           "etf": "0050",
-          "weight_pct": 0.87,
-          "shares": 13700297
+          "weight_pct": 2.01,
+          "shares": 91743010
+        },
+        {
+          "etf": "00990A",
+          "weight_pct": 0.77,
+          "shares": 380000
         }
       ]
     },
@@ -2316,12 +2378,12 @@
         },
         {
           "etf": "00992A",
-          "weight_pct": 3.92,
+          "weight_pct": 3.9,
           "shares": 364000
         },
         {
           "etf": "00982A",
-          "weight_pct": 3.32,
+          "weight_pct": 3.29,
           "shares": 301000
         },
         {
@@ -2352,7 +2414,7 @@
         },
         {
           "etf": "00992A",
-          "weight_pct": 4.3,
+          "weight_pct": 4.04,
           "shares": 242000
         },
         {
@@ -2364,37 +2426,6 @@
           "etf": "0050",
           "weight_pct": 0.46,
           "shares": 1518276
-        }
-      ]
-    },
-    {
-      "stock_id": "3711",
-      "stock_name": "日月光投控",
-      "industry": "半導體業",
-      "tags": [
-        "封裝測試",
-        "AI"
-      ],
-      "held_by": [
-        {
-          "etf": "00981A",
-          "weight_pct": 4.91,
-          "shares": 25561000
-        },
-        {
-          "etf": "00991A",
-          "weight_pct": 4.085,
-          "shares": 4800000
-        },
-        {
-          "etf": "00980A",
-          "weight_pct": 2.54,
-          "shares": 771000
-        },
-        {
-          "etf": "0050",
-          "weight_pct": 2.01,
-          "shares": 91743010
         }
       ]
     },
@@ -2572,7 +2603,7 @@
         },
         {
           "etf": "00990A",
-          "weight_pct": 1.15,
+          "weight_pct": 1.24,
           "shares": 57000
         },
         {
@@ -2777,7 +2808,7 @@
       "held_by": [
         {
           "etf": "00982A",
-          "weight_pct": 8.81,
+          "weight_pct": 9.45,
           "shares": 7059000
         },
         {
@@ -2816,6 +2847,32 @@
       ]
     },
     {
+      "stock_id": "8996",
+      "stock_name": "高力",
+      "industry": "電機機械",
+      "tags": [
+        "散熱",
+        "AI"
+      ],
+      "held_by": [
+        {
+          "etf": "00992A",
+          "weight_pct": 4.96,
+          "shares": 1743000
+        },
+        {
+          "etf": "00981A",
+          "weight_pct": 0.37,
+          "shares": 981000
+        },
+        {
+          "etf": "00980A",
+          "weight_pct": 0.34,
+          "shares": 58000
+        }
+      ]
+    },
+    {
       "stock_id": "3189",
       "stock_name": "景碩",
       "industry": "半導體業",
@@ -2837,32 +2894,6 @@
           "etf": "00980A",
           "weight_pct": 0.9,
           "shares": 266000
-        }
-      ]
-    },
-    {
-      "stock_id": "8996",
-      "stock_name": "高力",
-      "industry": "電機機械",
-      "tags": [
-        "散熱",
-        "AI"
-      ],
-      "held_by": [
-        {
-          "etf": "00992A",
-          "weight_pct": 4.38,
-          "shares": 1743000
-        },
-        {
-          "etf": "00981A",
-          "weight_pct": 0.37,
-          "shares": 981000
-        },
-        {
-          "etf": "00980A",
-          "weight_pct": 0.34,
-          "shares": 58000
         }
       ]
     },
@@ -3489,7 +3520,7 @@
       "held_by": [
         {
           "etf": "00982A",
-          "weight_pct": 6.2,
+          "weight_pct": 6.05,
           "shares": 4637000
         }
       ]
@@ -3502,7 +3533,7 @@
       "held_by": [
         {
           "etf": "00982A",
-          "weight_pct": 5.82,
+          "weight_pct": 5.76,
           "shares": 4018000
         }
       ]
@@ -3515,7 +3546,7 @@
       "held_by": [
         {
           "etf": "00982A",
-          "weight_pct": 5.31,
+          "weight_pct": 5.16,
           "shares": 1330000
         }
       ]
