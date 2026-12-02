@@ -55,11 +55,11 @@
           "market": "TW"
         },
         {
-          "stock_id": "2383",
+          "stock_id": "\"2383\")",
           "stock_name": "台光電",
           "weight_pct": 1.28,
           "shares": 8028452,
-          "market": "TW"
+          "market": "OTHER"
         },
         {
           "stock_id": "2891",
@@ -301,7 +301,7 @@
         },
         {
           "stock_id": "2395",
-          "stock_name": "\"研華\")",
+          "stock_name": "研華",
           "weight_pct": 0.3,
           "shares": 12752395,
           "market": "TW"
@@ -2120,48 +2120,6 @@
       ]
     },
     {
-      "stock_id": "2383",
-      "stock_name": "台光電",
-      "industry": "電子零組件業",
-      "tags": [
-        "CPO",
-        "PCB",
-        "AI"
-      ],
-      "held_by": [
-        {
-          "etf": "00991A",
-          "weight_pct": 8.968,
-          "shares": 1450000
-        },
-        {
-          "etf": "00981A",
-          "weight_pct": 6.96,
-          "shares": 4990000
-        },
-        {
-          "etf": "00992A",
-          "weight_pct": 5.74,
-          "shares": 610000
-        },
-        {
-          "etf": "00980A",
-          "weight_pct": 5.39,
-          "shares": 233000
-        },
-        {
-          "etf": "00982A",
-          "weight_pct": 3.56,
-          "shares": 369000
-        },
-        {
-          "etf": "0050",
-          "weight_pct": 1.28,
-          "shares": 8028452
-        }
-      ]
-    },
-    {
       "stock_id": "3008",
       "stock_name": "大立光",
       "industry": "光電業",
@@ -2196,6 +2154,43 @@
           "etf": "00981A",
           "weight_pct": 0.0,
           "shares": 2000
+        }
+      ]
+    },
+    {
+      "stock_id": "2383",
+      "stock_name": "台光電",
+      "industry": "電子零組件業",
+      "tags": [
+        "CPO",
+        "PCB",
+        "AI"
+      ],
+      "held_by": [
+        {
+          "etf": "00991A",
+          "weight_pct": 8.968,
+          "shares": 1450000
+        },
+        {
+          "etf": "00981A",
+          "weight_pct": 6.96,
+          "shares": 4990000
+        },
+        {
+          "etf": "00992A",
+          "weight_pct": 5.74,
+          "shares": 610000
+        },
+        {
+          "etf": "00980A",
+          "weight_pct": 5.39,
+          "shares": 233000
+        },
+        {
+          "etf": "00982A",
+          "weight_pct": 3.56,
+          "shares": 369000
         }
       ]
     },
