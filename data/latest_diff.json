@@ -3,184 +3,6 @@
   "as_of_baseline": "2026-12-02",
   "is_stale": false,
   "by_etf": {
-    "00990A": {
-      "added": [],
-      "removed": [
-        {
-          "stock_id": "3017",
-          "stock_name": "奇鋐",
-          "shares": 190000
-        }
-      ],
-      "changed": []
-    },
-    "00992A": {
-      "added": [],
-      "removed": [],
-      "changed": [
-        {
-          "stock_id": "2383",
-          "stock_name": "台光電",
-          "shares_now": 615000,
-          "shares_prev": 610000,
-          "shares_delta": 5000
-        }
-      ]
-    },
-    "00991A": {
-      "added": [
-        {
-          "stock_id": "2313",
-          "stock_name": "華通電腦",
-          "shares": 700000
-        },
-        {
-          "stock_id": "3529",
-          "stock_name": "力旺電子",
-          "shares": 70000
-        }
-      ],
-      "removed": [
-        {
-          "stock_id": "2886",
-          "stock_name": "兆豐金融",
-          "shares": 8000
-        },
-        {
-          "stock_id": "2884",
-          "stock_name": "玉山金融",
-          "shares": 8000
-        }
-      ],
-      "changed": [
-        {
-          "stock_id": "2885",
-          "stock_name": "元大金融",
-          "shares_now": 9360,
-          "shares_prev": 2400360,
-          "shares_delta": -2391000
-        },
-        {
-          "stock_id": "2891",
-          "stock_name": "中國信託",
-          "shares_now": 9000,
-          "shares_prev": 2200000,
-          "shares_delta": -2191000
-        },
-        {
-          "stock_id": "2882",
-          "stock_name": "國泰金融",
-          "shares_now": 9000,
-          "shares_prev": 1500000,
-          "shares_delta": -1491000
-        },
-        {
-          "stock_id": "2881",
-          "stock_name": "富邦金融",
-          "shares_now": 9000,
-          "shares_prev": 1100000,
-          "shares_delta": -1091000
-        },
-        {
-          "stock_id": "3231",
-          "stock_name": "緯創資通",
-          "shares_now": 950000,
-          "shares_prev": 1900000,
-          "shares_delta": -950000
-        },
-        {
-          "stock_id": "2317",
-          "stock_name": "鴻海精密",
-          "shares_now": 700000,
-          "shares_prev": 1400000,
-          "shares_delta": -700000
-        },
-        {
-          "stock_id": "2330",
-          "stock_name": "台灣積體",
-          "shares_now": 4200000,
-          "shares_prev": 4800000,
-          "shares_delta": -600000
-        },
-        {
-          "stock_id": "2408",
-          "stock_name": "南亞科技",
-          "shares_now": 430000,
-          "shares_prev": 1000000,
-          "shares_delta": -570000
-        },
-        {
-          "stock_id": "2382",
-          "stock_name": "廣達電腦",
-          "shares_now": 550000,
-          "shares_prev": 1100000,
-          "shares_delta": -550000
-        },
-        {
-          "stock_id": "3026",
-          "stock_name": "禾伸堂企",
-          "shares_now": 375000,
-          "shares_prev": 800000,
-          "shares_delta": -425000
-        },
-        {
-          "stock_id": "4958",
-          "stock_name": "臻鼎-KY",
-          "shares_now": 2400000,
-          "shares_prev": 2100000,
-          "shares_delta": 300000
-        },
-        {
-          "stock_id": "2308",
-          "stock_name": "台達電子",
-          "shares_now": 1200000,
-          "shares_prev": 1080000,
-          "shares_delta": 120000
-        },
-        {
-          "stock_id": "1476",
-          "stock_name": "儒鴻企業",
-          "shares_now": 320000,
-          "shares_prev": 210000,
-          "shares_delta": 110000
-        },
-        {
-          "stock_id": "8299",
-          "stock_name": "群聯電子",
-          "shares_now": 85000,
-          "shares_prev": 170000,
-          "shares_delta": -85000
-        },
-        {
-          "stock_id": "6805",
-          "stock_name": "富世達股",
-          "shares_now": 80000,
-          "shares_prev": 165000,
-          "shares_delta": -85000
-        },
-        {
-          "stock_id": "2368",
-          "stock_name": "金像電子",
-          "shares_now": 1500000,
-          "shares_prev": 1450000,
-          "shares_delta": 50000
-        },
-        {
-          "stock_id": "3008",
-          "stock_name": "大立光電",
-          "shares_now": 1000,
-          "shares_prev": 30000,
-          "shares_delta": -29000
-        },
-        {
-          "stock_id": "3653",
-          "stock_name": "健策精密",
-          "shares_now": 430000,
-          "shares_prev": 415000,
-          "shares_delta": 15000
-        }
-      ]
-    },
     "00981A": {
       "added": [],
       "removed": [
@@ -621,6 +443,30 @@
         }
       ]
     },
+    "00992A": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "stock_id": "2383",
+          "stock_name": "台光電",
+          "shares_now": 615000,
+          "shares_prev": 610000,
+          "shares_delta": 5000
+        }
+      ]
+    },
+    "00990A": {
+      "added": [],
+      "removed": [
+        {
+          "stock_id": "3017",
+          "stock_name": "奇鋐",
+          "shares": 190000
+        }
+      ],
+      "changed": []
+    },
     "00980A": {
       "added": [],
       "removed": [
@@ -691,6 +537,160 @@
       "added": [],
       "removed": [],
       "changed": []
+    },
+    "00991A": {
+      "added": [
+        {
+          "stock_id": "2313",
+          "stock_name": "華通電腦",
+          "shares": 700000
+        },
+        {
+          "stock_id": "3529",
+          "stock_name": "力旺電子",
+          "shares": 70000
+        }
+      ],
+      "removed": [
+        {
+          "stock_id": "2886",
+          "stock_name": "兆豐金融",
+          "shares": 8000
+        },
+        {
+          "stock_id": "2884",
+          "stock_name": "玉山金融",
+          "shares": 8000
+        }
+      ],
+      "changed": [
+        {
+          "stock_id": "2885",
+          "stock_name": "元大金融",
+          "shares_now": 9360,
+          "shares_prev": 2400360,
+          "shares_delta": -2391000
+        },
+        {
+          "stock_id": "2891",
+          "stock_name": "中國信託",
+          "shares_now": 9000,
+          "shares_prev": 2200000,
+          "shares_delta": -2191000
+        },
+        {
+          "stock_id": "2882",
+          "stock_name": "國泰金融",
+          "shares_now": 9000,
+          "shares_prev": 1500000,
+          "shares_delta": -1491000
+        },
+        {
+          "stock_id": "2881",
+          "stock_name": "富邦金融",
+          "shares_now": 9000,
+          "shares_prev": 1100000,
+          "shares_delta": -1091000
+        },
+        {
+          "stock_id": "3231",
+          "stock_name": "緯創資通",
+          "shares_now": 950000,
+          "shares_prev": 1900000,
+          "shares_delta": -950000
+        },
+        {
+          "stock_id": "2317",
+          "stock_name": "鴻海精密",
+          "shares_now": 700000,
+          "shares_prev": 1400000,
+          "shares_delta": -700000
+        },
+        {
+          "stock_id": "2330",
+          "stock_name": "台灣積體",
+          "shares_now": 4200000,
+          "shares_prev": 4800000,
+          "shares_delta": -600000
+        },
+        {
+          "stock_id": "2408",
+          "stock_name": "南亞科技",
+          "shares_now": 430000,
+          "shares_prev": 1000000,
+          "shares_delta": -570000
+        },
+        {
+          "stock_id": "2382",
+          "stock_name": "廣達電腦",
+          "shares_now": 550000,
+          "shares_prev": 1100000,
+          "shares_delta": -550000
+        },
+        {
+          "stock_id": "3026",
+          "stock_name": "禾伸堂企",
+          "shares_now": 375000,
+          "shares_prev": 800000,
+          "shares_delta": -425000
+        },
+        {
+          "stock_id": "4958",
+          "stock_name": "臻鼎-KY",
+          "shares_now": 2400000,
+          "shares_prev": 2100000,
+          "shares_delta": 300000
+        },
+        {
+          "stock_id": "2308",
+          "stock_name": "台達電子",
+          "shares_now": 1200000,
+          "shares_prev": 1080000,
+          "shares_delta": 120000
+        },
+        {
+          "stock_id": "1476",
+          "stock_name": "儒鴻企業",
+          "shares_now": 320000,
+          "shares_prev": 210000,
+          "shares_delta": 110000
+        },
+        {
+          "stock_id": "8299",
+          "stock_name": "群聯電子",
+          "shares_now": 85000,
+          "shares_prev": 170000,
+          "shares_delta": -85000
+        },
+        {
+          "stock_id": "6805",
+          "stock_name": "富世達股",
+          "shares_now": 80000,
+          "shares_prev": 165000,
+          "shares_delta": -85000
+        },
+        {
+          "stock_id": "2368",
+          "stock_name": "金像電子",
+          "shares_now": 1500000,
+          "shares_prev": 1450000,
+          "shares_delta": 50000
+        },
+        {
+          "stock_id": "3008",
+          "stock_name": "大立光電",
+          "shares_now": 1000,
+          "shares_prev": 30000,
+          "shares_delta": -29000
+        },
+        {
+          "stock_id": "3653",
+          "stock_name": "健策精密",
+          "shares_now": 430000,
+          "shares_prev": 415000,
+          "shares_delta": 15000
+        }
+      ]
     }
   }
 }
