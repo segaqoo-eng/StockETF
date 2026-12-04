@@ -1,37 +1,37 @@
 {
   "window_days": 7,
-  "as_of_today": "2026-12-04",
-  "as_of_baseline": "2026-11-27",
+  "as_of_today": "2026-12-05",
+  "as_of_baseline": "2026-11-28",
   "top_added": [
     {
       "stock_id": "2383",
       "stock_name": "台光電",
       "etf_count": 7,
-      "total_delta": 5.584
+      "total_delta": 5.854
     },
     {
       "stock_id": "3037",
       "stock_name": "欣興",
       "etf_count": 5,
-      "total_delta": 3.949
+      "total_delta": 3.889
     },
     {
       "stock_id": "3711",
       "stock_name": "日月光投控",
       "etf_count": 5,
-      "total_delta": 2.747
-    },
-    {
-      "stock_id": "3189",
-      "stock_name": "景碩",
-      "etf_count": 3,
-      "total_delta": 2.331
+      "total_delta": 3.287
     },
     {
       "stock_id": "6223",
       "stock_name": "旺矽",
       "etf_count": 5,
-      "total_delta": 2.213
+      "total_delta": 2.483
+    },
+    {
+      "stock_id": "3189",
+      "stock_name": "景碩科技",
+      "etf_count": 3,
+      "total_delta": 2.301
     }
   ],
   "top_removed": [
@@ -39,31 +39,31 @@
       "stock_id": "2330",
       "stock_name": "台積電",
       "etf_count": 6,
-      "total_delta": -5.342
+      "total_delta": -4.602
     },
     {
       "stock_id": "2891",
-      "stock_name": "中信金",
+      "stock_name": "中國信託",
       "etf_count": 3,
-      "total_delta": -1.149
+      "total_delta": -1.139
+    },
+    {
+      "stock_id": "6669",
+      "stock_name": "緯穎科技",
+      "etf_count": 4,
+      "total_delta": -1.086
+    },
+    {
+      "stock_id": "3665",
+      "stock_name": "貿聯-KY",
+      "etf_count": 2,
+      "total_delta": -0.948
     },
     {
       "stock_id": "3026",
-      "stock_name": "禾伸堂企業",
+      "stock_name": "禾伸堂企",
       "etf_count": 2,
       "total_delta": -0.849
-    },
-    {
-      "stock_id": "2881",
-      "stock_name": "富邦金融",
-      "etf_count": 2,
-      "total_delta": -0.808
-    },
-    {
-      "stock_id": "2603",
-      "stock_name": "長榮海運",
-      "etf_count": 1,
-      "total_delta": -0.801
     }
   ]
 }
