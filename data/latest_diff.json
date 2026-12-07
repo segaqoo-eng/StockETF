@@ -3,54 +3,10 @@
   "as_of_baseline": "2026-12-07",
   "is_stale": false,
   "by_etf": {
-    "00982A": {
-      "added": [],
-      "removed": [],
-      "changed": []
-    },
     "00980A": {
       "added": [],
       "removed": [],
       "changed": []
-    },
-    "00990A": {
-      "added": [
-        {
-          "stock_id": "2383",
-          "stock_name": "台光電",
-          "shares": 60000
-        }
-      ],
-      "removed": [],
-      "changed": [
-        {
-          "stock_id": "8996",
-          "stock_name": "高力",
-          "shares_now": 226000,
-          "shares_prev": 13000,
-          "shares_delta": 213000
-        },
-        {
-          "stock_id": "3443",
-          "stock_name": "創意",
-          "shares_now": 87000,
-          "shares_prev": 57000,
-          "shares_delta": 30000
-        }
-      ]
-    },
-    "0050": {
-      "added": [],
-      "removed": [],
-      "changed": [
-        {
-          "stock_id": "2890",
-          "stock_name": "永豐金",
-          "shares_now": 375046181,
-          "shares_prev": 374763181,
-          "shares_delta": 283000
-        }
-      ]
     },
     "00991A": {
       "added": [
@@ -110,17 +66,17 @@
           "shares_delta": -150000
         },
         {
-          "stock_id": "2330",
-          "stock_name": "台灣積體",
-          "shares_now": 4100000,
-          "shares_prev": 4200000,
-          "shares_delta": -100000
-        },
-        {
           "stock_id": "2382",
           "stock_name": "廣達電腦",
           "shares_now": 450000,
           "shares_prev": 550000,
+          "shares_delta": -100000
+        },
+        {
+          "stock_id": "2330",
+          "stock_name": "台灣積體",
+          "shares_now": 4100000,
+          "shares_prev": 4200000,
           "shares_delta": -100000
         },
         {
@@ -146,6 +102,61 @@
         }
       ]
     },
+    "00982A": {
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
+    "0050": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "stock_id": "2890",
+          "stock_name": "永豐金",
+          "shares_now": 375046181,
+          "shares_prev": 374763181,
+          "shares_delta": 283000
+        }
+      ]
+    },
+    "00990A": {
+      "added": [
+        {
+          "stock_id": "2383",
+          "stock_name": "台光電",
+          "shares": 60000
+        }
+      ],
+      "removed": [],
+      "changed": [
+        {
+          "stock_id": "8996",
+          "stock_name": "高力",
+          "shares_now": 226000,
+          "shares_prev": 13000,
+          "shares_delta": 213000
+        },
+        {
+          "stock_id": "3443",
+          "stock_name": "創意",
+          "shares_now": 87000,
+          "shares_prev": 57000,
+          "shares_delta": 30000
+        }
+      ]
+    },
+    "00981A": {
+      "added": [],
+      "removed": [
+        {
+          "stock_id": "3661",
+          "stock_name": "世芯-KY",
+          "shares": 1000
+        }
+      ],
+      "changed": []
+    },
     "00992A": {
       "added": [
         {
@@ -170,17 +181,6 @@
           "shares_delta": 2000
         }
       ]
-    },
-    "00981A": {
-      "added": [],
-      "removed": [
-        {
-          "stock_id": "3661",
-          "stock_name": "世芯-KY",
-          "shares": 1000
-        }
-      ],
-      "changed": []
     }
   }
 }
