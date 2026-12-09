@@ -1,69 +1,69 @@
 {
   "window_days": 7,
-  "as_of_today": "2026-12-09",
-  "as_of_baseline": "2026-12-02",
+  "as_of_today": "2026-12-10",
+  "as_of_baseline": "2026-12-03",
   "top_added": [
     {
       "stock_id": "3443",
       "stock_name": "創意",
-      "etf_count": 5,
-      "total_delta": 6.34
+      "etf_count": 3,
+      "total_delta": 5.84
     },
     {
-      "stock_id": "2383",
-      "stock_name": "台光電",
-      "etf_count": 6,
-      "total_delta": 5.716
+      "stock_id": "2330",
+      "stock_name": "台積電",
+      "etf_count": 5,
+      "total_delta": 2.098
+    },
+    {
+      "stock_id": "2345",
+      "stock_name": "智邦",
+      "etf_count": 5,
+      "total_delta": 1.736
+    },
+    {
+      "stock_id": "3529",
+      "stock_name": "力旺電子",
+      "etf_count": 1,
+      "total_delta": 1.422
     },
     {
       "stock_id": "3711",
       "stock_name": "日月光投控",
-      "etf_count": 4,
-      "total_delta": 1.766
-    },
-    {
-      "stock_id": "8996",
-      "stock_name": "高力",
-      "etf_count": 4,
-      "total_delta": 1.5
-    },
-    {
-      "stock_id": "3037",
-      "stock_name": "欣興",
-      "etf_count": 5,
-      "total_delta": 1.191
+      "etf_count": 3,
+      "total_delta": 1.377
     }
   ],
   "top_removed": [
     {
       "stock_id": "6223",
       "stock_name": "旺矽",
-      "etf_count": 5,
-      "total_delta": -3.532
-    },
-    {
-      "stock_id": "6669",
-      "stock_name": "緯穎",
-      "etf_count": 3,
-      "total_delta": -1.629
+      "etf_count": 4,
+      "total_delta": -4.894
     },
     {
       "stock_id": "3665",
       "stock_name": "貿聯-KY",
       "etf_count": 4,
-      "total_delta": -1.047
+      "total_delta": -1.872
     },
     {
-      "stock_id": "8046",
-      "stock_name": "南電",
+      "stock_id": "6531",
+      "stock_name": "愛普*",
       "etf_count": 1,
-      "total_delta": -0.827
+      "total_delta": -1.07
     },
     {
-      "stock_id": "2330",
-      "stock_name": "台積電",
-      "etf_count": 5,
-      "total_delta": -0.769
+      "stock_id": "6669",
+      "stock_name": "緯穎",
+      "etf_count": 2,
+      "total_delta": -1.033
+    },
+    {
+      "stock_id": "3037",
+      "stock_name": "欣興",
+      "etf_count": 4,
+      "total_delta": -0.997
     }
   ]
 }
