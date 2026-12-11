@@ -3,29 +3,13 @@
   "as_of_baseline": "2026-12-10",
   "is_stale": false,
   "by_etf": {
-    "00981A": {
+    "00990A": {
       "added": [],
-      "removed": [],
-      "changed": []
-    },
-    "00991A": {
-      "added": [],
-      "removed": [],
-      "changed": []
-    },
-    "00992A": {
-      "added": [
-        {
-          "stock_id": "6223",
-          "stock_name": "旺矽",
-          "shares": 364000
-        }
-      ],
       "removed": [
         {
-          "stock_id": "2059",
-          "stock_name": "川湖",
-          "shares": 242000
+          "stock_id": "3017",
+          "stock_name": "奇鋐",
+          "shares": 190000
         }
       ],
       "changed": []
@@ -42,6 +26,16 @@
           "shares_delta": -844000
         }
       ]
+    },
+    "00980A": {
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
+    "00991A": {
+      "added": [],
+      "removed": [],
+      "changed": []
     },
     "0050": {
       "added": [
@@ -397,18 +391,24 @@
         }
       ]
     },
-    "00990A": {
-      "added": [],
+    "00992A": {
+      "added": [
+        {
+          "stock_id": "6223",
+          "stock_name": "旺矽",
+          "shares": 364000
+        }
+      ],
       "removed": [
         {
-          "stock_id": "3017",
-          "stock_name": "奇鋐",
-          "shares": 190000
+          "stock_id": "2059",
+          "stock_name": "川湖",
+          "shares": 242000
         }
       ],
       "changed": []
     },
-    "00980A": {
+    "00981A": {
       "added": [],
       "removed": [],
       "changed": []
