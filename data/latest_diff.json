@@ -1,398 +1,9 @@
 {
-  "as_of_today": "2026-12-11",
-  "as_of_baseline": "2026-12-10",
+  "as_of_today": "2026-12-12",
+  "as_of_baseline": "2026-12-11",
   "is_stale": false,
   "by_etf": {
-    "00982A": {
-      "added": [],
-      "removed": [],
-      "changed": [
-        {
-          "stock_id": "6531",
-          "stock_name": "愛普*",
-          "shares_now": 3300000,
-          "shares_prev": 4144000,
-          "shares_delta": -844000
-        }
-      ]
-    },
     "00992A": {
-      "added": [
-        {
-          "stock_id": "6223",
-          "stock_name": "旺矽",
-          "shares": 364000
-        }
-      ],
-      "removed": [
-        {
-          "stock_id": "2059",
-          "stock_name": "川湖",
-          "shares": 242000
-        }
-      ],
-      "changed": []
-    },
-    "00991A": {
-      "added": [],
-      "removed": [],
-      "changed": []
-    },
-    "0050": {
-      "added": [
-        {
-          "stock_id": "2395",
-          "stock_name": "研華",
-          "shares": 12798475
-        }
-      ],
-      "removed": [
-        {
-          "stock_id": "2383",
-          "stock_name": "台光電",
-          "shares": 8041891
-        }
-      ],
-      "changed": [
-        {
-          "stock_id": "2330",
-          "stock_name": "台積電",
-          "shares_now": 677934004,
-          "shares_prev": 676623947,
-          "shares_delta": 1310057
-        },
-        {
-          "stock_id": "2887",
-          "stock_name": "台新新光金",
-          "shares_now": 650281740,
-          "shares_prev": 649021535,
-          "shares_delta": 1260205
-        },
-        {
-          "stock_id": "2891",
-          "stock_name": "中信金",
-          "shares_now": 491007085,
-          "shares_prev": 490055777,
-          "shares_delta": 951308
-        },
-        {
-          "stock_id": "2884",
-          "stock_name": "玉山金",
-          "shares_now": 443653120,
-          "shares_prev": 442793688,
-          "shares_delta": 859432
-        },
-        {
-          "stock_id": "2883",
-          "stock_name": "凱基金",
-          "shares_now": 437053351,
-          "shares_prev": 436206485,
-          "shares_delta": 846866
-        },
-        {
-          "stock_id": "2890",
-          "stock_name": "永豐金",
-          "shares_now": 376156706,
-          "shares_prev": 375427731,
-          "shares_delta": 728975
-        },
-        {
-          "stock_id": "2317",
-          "stock_name": "鴻海",
-          "shares_now": 338840061,
-          "shares_prev": 338183436,
-          "shares_delta": 656625
-        },
-        {
-          "stock_id": "2886",
-          "stock_name": "兆豐金",
-          "shares_now": 328246920,
-          "shares_prev": 327611410,
-          "shares_delta": 635510
-        },
-        {
-          "stock_id": "2303",
-          "stock_name": "聯電",
-          "shares_now": 323669616,
-          "shares_prev": 323042346,
-          "shares_delta": 627270
-        },
-        {
-          "stock_id": "2885",
-          "stock_name": "元大金",
-          "shares_now": 318367258,
-          "shares_prev": 317750700,
-          "shares_delta": 616558
-        },
-        {
-          "stock_id": "2892",
-          "stock_name": "第一金",
-          "shares_now": 311092703,
-          "shares_prev": 310490462,
-          "shares_delta": 602241
-        },
-        {
-          "stock_id": "5880",
-          "stock_name": "合庫金",
-          "shares_now": 298771724,
-          "shares_prev": 298194718,
-          "shares_delta": 577006
-        },
-        {
-          "stock_id": "2882",
-          "stock_name": "國泰金",
-          "shares_now": 264747108,
-          "shares_prev": 264234271,
-          "shares_delta": 512837
-        },
-        {
-          "stock_id": "2880",
-          "stock_name": "華南金",
-          "shares_now": 257892365,
-          "shares_prev": 257393124,
-          "shares_delta": 499241
-        },
-        {
-          "stock_id": "2881",
-          "stock_name": "富邦金",
-          "shares_now": 231519571,
-          "shares_prev": 231071109,
-          "shares_delta": 448462
-        },
-        {
-          "stock_id": "1216",
-          "stock_name": "統一",
-          "shares_now": 137462407,
-          "shares_prev": 137196770,
-          "shares_delta": 265637
-        },
-        {
-          "stock_id": "1303",
-          "stock_name": "南亞",
-          "shares_now": 136740889,
-          "shares_prev": 136476076,
-          "shares_delta": 264813
-        },
-        {
-          "stock_id": "2412",
-          "stock_name": "中華電",
-          "shares_now": 105973508,
-          "shares_prev": 105768435,
-          "shares_delta": 205073
-        },
-        {
-          "stock_id": "3711",
-          "stock_name": "日月光投控",
-          "shares_now": 92075554,
-          "shares_prev": 91897158,
-          "shares_delta": 178396
-        },
-        {
-          "stock_id": "2344",
-          "stock_name": "華邦電",
-          "shares_now": 85879363,
-          "shares_prev": 85713018,
-          "shares_delta": 166345
-        },
-        {
-          "stock_id": "3231",
-          "stock_name": "緯創",
-          "shares_now": 83830290,
-          "shares_prev": 83667962,
-          "shares_delta": 162328
-        },
-        {
-          "stock_id": "2382",
-          "stock_name": "廣達",
-          "shares_now": 73405874,
-          "shares_prev": 73263837,
-          "shares_delta": 142037
-        },
-        {
-          "stock_id": "2301",
-          "stock_name": "光寶科",
-          "shares_now": 54306082,
-          "shares_prev": 54200919,
-          "shares_delta": 105163
-        },
-        {
-          "stock_id": "2308",
-          "stock_name": "台達電",
-          "shares_now": 53571604,
-          "shares_prev": 53467780,
-          "shares_delta": 103824
-        },
-        {
-          "stock_id": "4904",
-          "stock_name": "遠傳",
-          "shares_now": 49281689,
-          "shares_prev": 49186311,
-          "shares_delta": 95378
-        },
-        {
-          "stock_id": "2327",
-          "stock_name": "國巨*",
-          "shares_now": 43709078,
-          "shares_prev": 43624412,
-          "shares_delta": 84666
-        },
-        {
-          "stock_id": "2454",
-          "stock_name": "聯發科",
-          "shares_now": 40906940,
-          "shares_prev": 40827836,
-          "shares_delta": 79104
-        },
-        {
-          "stock_id": "3045",
-          "stock_name": "台灣大",
-          "shares_now": 39337420,
-          "shares_prev": 39261509,
-          "shares_delta": 75911
-        },
-        {
-          "stock_id": "3037",
-          "stock_name": "欣興",
-          "shares_now": 36602944,
-          "shares_prev": 36532080,
-          "shares_delta": 70864
-        },
-        {
-          "stock_id": "2408",
-          "stock_name": "南亞科",
-          "shares_now": 35817533,
-          "shares_prev": 35748214,
-          "shares_delta": 69319
-        },
-        {
-          "stock_id": "6505",
-          "stock_name": "台塑化",
-          "shares_now": 32038424,
-          "shares_prev": 31976727,
-          "shares_delta": 61697
-        },
-        {
-          "stock_id": "2449",
-          "stock_name": "京元電子",
-          "shares_now": 31746108,
-          "shares_prev": 31684720,
-          "shares_delta": 61388
-        },
-        {
-          "stock_id": "2603",
-          "stock_name": "長榮",
-          "shares_now": 30261625,
-          "shares_prev": 30203224,
-          "shares_delta": 58401
-        },
-        {
-          "stock_id": "4958",
-          "stock_name": "臻鼎-KY",
-          "shares_now": 21921909,
-          "shares_prev": 21879473,
-          "shares_delta": 42436
-        },
-        {
-          "stock_id": "2357",
-          "stock_name": "華碩",
-          "shares_now": 18729504,
-          "shares_prev": 18693248,
-          "shares_delta": 36256
-        },
-        {
-          "stock_id": "2345",
-          "stock_name": "智邦",
-          "shares_now": 13875581,
-          "shares_prev": 13848595,
-          "shares_delta": 26986
-        },
-        {
-          "stock_id": "2360",
-          "stock_name": "致茂",
-          "shares_now": 10227964,
-          "shares_prev": 10208188,
-          "shares_delta": 19776
-        },
-        {
-          "stock_id": "2368",
-          "stock_name": "金像電",
-          "shares_now": 9659043,
-          "shares_prev": 9640400,
-          "shares_delta": 18643
-        },
-        {
-          "stock_id": "3017",
-          "stock_name": "奇鋐",
-          "shares_now": 8878766,
-          "shares_prev": 8861565,
-          "shares_delta": 17201
-        },
-        {
-          "stock_id": "6446",
-          "stock_name": "藥華藥",
-          "shares_now": 8718696,
-          "shares_prev": 8701804,
-          "shares_delta": 16892
-        },
-        {
-          "stock_id": "6669",
-          "stock_name": "緯穎",
-          "shares_now": 8598958,
-          "shares_prev": 8582375,
-          "shares_delta": 16583
-        },
-        {
-          "stock_id": "8046",
-          "stock_name": "南電",
-          "shares_now": 6951601,
-          "shares_prev": 6938211,
-          "shares_delta": 13390
-        },
-        {
-          "stock_id": "3665",
-          "stock_name": "貿聯-KY",
-          "shares_now": 4963222,
-          "shares_prev": 4953643,
-          "shares_delta": 9579
-        },
-        {
-          "stock_id": "3008",
-          "stock_name": "大立光",
-          "shares_now": 2604074,
-          "shares_prev": 2599027,
-          "shares_delta": 5047
-        },
-        {
-          "stock_id": "3653",
-          "stock_name": "健策",
-          "shares_now": 2415115,
-          "shares_prev": 2410480,
-          "shares_delta": 4635
-        },
-        {
-          "stock_id": "3443",
-          "stock_name": "創意",
-          "shares_now": 2223779,
-          "shares_prev": 2219556,
-          "shares_delta": 4223
-        },
-        {
-          "stock_id": "7769",
-          "stock_name": "鴻勁",
-          "shares_now": 1577274,
-          "shares_prev": 1574287,
-          "shares_delta": 2987
-        },
-        {
-          "stock_id": "2059",
-          "stock_name": "川湖",
-          "shares_now": 1523652,
-          "shares_prev": 1520768,
-          "shares_delta": 2884
-        }
-      ]
-    },
-    "00981A": {
       "added": [],
       "removed": [],
       "changed": []
@@ -402,16 +13,425 @@
       "removed": [],
       "changed": []
     },
+    "00982A": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "stock_id": "6531",
+          "stock_name": "愛普*",
+          "shares_now": 2942000,
+          "shares_prev": 3300000,
+          "shares_delta": -358000
+        }
+      ]
+    },
+    "00991A": {
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
+    "00981A": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "stock_id": "2454",
+          "stock_name": "聯發科",
+          "shares_now": 5673000,
+          "shares_prev": 6012000,
+          "shares_delta": -339000
+        }
+      ]
+    },
     "00990A": {
       "added": [],
-      "removed": [
+      "removed": [],
+      "changed": [
+        {
+          "stock_id": "3711",
+          "stock_name": "日月光投控",
+          "shares_now": 357000,
+          "shares_prev": 614000,
+          "shares_delta": -257000
+        },
+        {
+          "stock_id": "2330",
+          "stock_name": "台積電",
+          "shares_now": 451000,
+          "shares_prev": 518000,
+          "shares_delta": -67000
+        },
+        {
+          "stock_id": "3443",
+          "stock_name": "創意",
+          "shares_now": 45000,
+          "shares_prev": 87000,
+          "shares_delta": -42000
+        },
+        {
+          "stock_id": "2454",
+          "stock_name": "聯發科",
+          "shares_now": 156000,
+          "shares_prev": 193000,
+          "shares_delta": -37000
+        }
+      ]
+    },
+    "0050": {
+      "added": [
+        {
+          "stock_id": "2383",
+          "stock_name": "\"台光電\")",
+          "shares": 8070060
+        }
+      ],
+      "removed": [],
+      "changed": [
+        {
+          "stock_id": "2330",
+          "stock_name": "台積電",
+          "shares_now": 678991756,
+          "shares_prev": 677934004,
+          "shares_delta": 1057752
+        },
+        {
+          "stock_id": "2887",
+          "stock_name": "台新新光金",
+          "shares_now": 651299237,
+          "shares_prev": 650281740,
+          "shares_delta": 1017497
+        },
+        {
+          "stock_id": "2890",
+          "stock_name": "永豐金",
+          "shares_now": 377099203,
+          "shares_prev": 376156706,
+          "shares_delta": 942497
+        },
+        {
+          "stock_id": "2891",
+          "stock_name": "中信金",
+          "shares_now": 491775167,
+          "shares_prev": 491007085,
+          "shares_delta": 768082
+        },
+        {
+          "stock_id": "2884",
+          "stock_name": "玉山金",
+          "shares_now": 444347000,
+          "shares_prev": 443653120,
+          "shares_delta": 693880
+        },
+        {
+          "stock_id": "2883",
+          "stock_name": "凱基金",
+          "shares_now": 437737105,
+          "shares_prev": 437053351,
+          "shares_delta": 683754
+        },
+        {
+          "stock_id": "2317",
+          "stock_name": "鴻海",
+          "shares_now": 339370182,
+          "shares_prev": 338840061,
+          "shares_delta": 530121
+        },
+        {
+          "stock_id": "2886",
+          "stock_name": "兆豐金",
+          "shares_now": 328760109,
+          "shares_prev": 328246920,
+          "shares_delta": 513189
+        },
+        {
+          "stock_id": "2303",
+          "stock_name": "聯電",
+          "shares_now": 324176082,
+          "shares_prev": 323669616,
+          "shares_delta": 506466
+        },
+        {
+          "stock_id": "2885",
+          "stock_name": "元大金",
+          "shares_now": 318865092,
+          "shares_prev": 318367258,
+          "shares_delta": 497834
+        },
+        {
+          "stock_id": "2892",
+          "stock_name": "第一金",
+          "shares_now": 311579000,
+          "shares_prev": 311092703,
+          "shares_delta": 486297
+        },
+        {
+          "stock_id": "5880",
+          "stock_name": "合庫金",
+          "shares_now": 299237603,
+          "shares_prev": 298771724,
+          "shares_delta": 465879
+        },
+        {
+          "stock_id": "2882",
+          "stock_name": "國泰金",
+          "shares_now": 265161195,
+          "shares_prev": 264747108,
+          "shares_delta": 414087
+        },
+        {
+          "stock_id": "2880",
+          "stock_name": "華南金",
+          "shares_now": 258295496,
+          "shares_prev": 257892365,
+          "shares_delta": 403131
+        },
+        {
+          "stock_id": "2881",
+          "stock_name": "富邦金",
+          "shares_now": 231881700,
+          "shares_prev": 231519571,
+          "shares_delta": 362129
+        },
+        {
+          "stock_id": "1216",
+          "stock_name": "統一",
+          "shares_now": 137676879,
+          "shares_prev": 137462407,
+          "shares_delta": 214472
+        },
+        {
+          "stock_id": "1303",
+          "stock_name": "南亞",
+          "shares_now": 136954697,
+          "shares_prev": 136740889,
+          "shares_delta": 213808
+        },
+        {
+          "stock_id": "2412",
+          "stock_name": "中華電",
+          "shares_now": 106139093,
+          "shares_prev": 105973508,
+          "shares_delta": 165585
+        },
+        {
+          "stock_id": "3711",
+          "stock_name": "日月光投控",
+          "shares_now": 92219559,
+          "shares_prev": 92075554,
+          "shares_delta": 144005
+        },
+        {
+          "stock_id": "2344",
+          "stock_name": "華邦電",
+          "shares_now": 86013657,
+          "shares_prev": 85879363,
+          "shares_delta": 134294
+        },
+        {
+          "stock_id": "3231",
+          "stock_name": "緯創",
+          "shares_now": 83961347,
+          "shares_prev": 83830290,
+          "shares_delta": 131057
+        },
+        {
+          "stock_id": "2382",
+          "stock_name": "廣達",
+          "shares_now": 73520580,
+          "shares_prev": 73405874,
+          "shares_delta": 114706
+        },
+        {
+          "stock_id": "2301",
+          "stock_name": "光寶科",
+          "shares_now": 54390991,
+          "shares_prev": 54306082,
+          "shares_delta": 84909
+        },
+        {
+          "stock_id": "2308",
+          "stock_name": "台達電",
+          "shares_now": 53655434,
+          "shares_prev": 53571604,
+          "shares_delta": 83830
+        },
+        {
+          "stock_id": "4904",
+          "stock_name": "遠傳",
+          "shares_now": 49358713,
+          "shares_prev": 49281689,
+          "shares_delta": 77024
+        },
+        {
+          "stock_id": "2327",
+          "stock_name": "國巨*",
+          "shares_now": 43777387,
+          "shares_prev": 43709078,
+          "shares_delta": 68309
+        },
+        {
+          "stock_id": "2454",
+          "stock_name": "聯發科",
+          "shares_now": 40970850,
+          "shares_prev": 40906940,
+          "shares_delta": 63910
+        },
+        {
+          "stock_id": "3045",
+          "stock_name": "台灣大",
+          "shares_now": 39398757,
+          "shares_prev": 39337420,
+          "shares_delta": 61337
+        },
+        {
+          "stock_id": "3037",
+          "stock_name": "欣興",
+          "shares_now": 36660214,
+          "shares_prev": 36602944,
+          "shares_delta": 57270
+        },
+        {
+          "stock_id": "2408",
+          "stock_name": "南亞科",
+          "shares_now": 35873475,
+          "shares_prev": 35817533,
+          "shares_delta": 55942
+        },
+        {
+          "stock_id": "6505",
+          "stock_name": "台塑化",
+          "shares_now": 32088224,
+          "shares_prev": 32038424,
+          "shares_delta": 49800
+        },
+        {
+          "stock_id": "2449",
+          "stock_name": "京元電子",
+          "shares_now": 31795659,
+          "shares_prev": 31746108,
+          "shares_delta": 49551
+        },
+        {
+          "stock_id": "2603",
+          "stock_name": "長榮",
+          "shares_now": 30308769,
+          "shares_prev": 30261625,
+          "shares_delta": 47144
+        },
+        {
+          "stock_id": "4958",
+          "stock_name": "臻鼎-KY",
+          "shares_now": 21956188,
+          "shares_prev": 21921909,
+          "shares_delta": 34279
+        },
+        {
+          "stock_id": "2357",
+          "stock_name": "華碩",
+          "shares_now": 18758803,
+          "shares_prev": 18729504,
+          "shares_delta": 29299
+        },
+        {
+          "stock_id": "2345",
+          "stock_name": "智邦",
+          "shares_now": 13897327,
+          "shares_prev": 13875581,
+          "shares_delta": 21746
+        },
+        {
+          "stock_id": "2395",
+          "stock_name": "研華",
+          "shares_now": 12818478,
+          "shares_prev": 12798475,
+          "shares_delta": 20003
+        },
+        {
+          "stock_id": "2360",
+          "stock_name": "致茂",
+          "shares_now": 10243900,
+          "shares_prev": 10227964,
+          "shares_delta": 15936
+        },
+        {
+          "stock_id": "2368",
+          "stock_name": "金像電",
+          "shares_now": 9674149,
+          "shares_prev": 9659043,
+          "shares_delta": 15106
+        },
         {
           "stock_id": "3017",
           "stock_name": "奇鋐",
-          "shares": 190000
+          "shares_now": 8892627,
+          "shares_prev": 8878766,
+          "shares_delta": 13861
+        },
+        {
+          "stock_id": "6446",
+          "stock_name": "藥華藥",
+          "shares_now": 8732391,
+          "shares_prev": 8718696,
+          "shares_delta": 13695
+        },
+        {
+          "stock_id": "6669",
+          "stock_name": "緯穎",
+          "shares_now": 8612404,
+          "shares_prev": 8598958,
+          "shares_delta": 13446
+        },
+        {
+          "stock_id": "8046",
+          "stock_name": "南電",
+          "shares_now": 6962474,
+          "shares_prev": 6951601,
+          "shares_delta": 10873
+        },
+        {
+          "stock_id": "3665",
+          "stock_name": "貿聯-KY",
+          "shares_now": 4970941,
+          "shares_prev": 4963222,
+          "shares_delta": 7719
+        },
+        {
+          "stock_id": "3008",
+          "stock_name": "大立光",
+          "shares_now": 2608141,
+          "shares_prev": 2604074,
+          "shares_delta": 4067
+        },
+        {
+          "stock_id": "3653",
+          "stock_name": "健策",
+          "shares_now": 2418715,
+          "shares_prev": 2415115,
+          "shares_delta": 3600
+        },
+        {
+          "stock_id": "3443",
+          "stock_name": "創意",
+          "shares_now": 2227265,
+          "shares_prev": 2223779,
+          "shares_delta": 3486
+        },
+        {
+          "stock_id": "7769",
+          "stock_name": "鴻勁",
+          "shares_now": 1579681,
+          "shares_prev": 1577274,
+          "shares_delta": 2407
+        },
+        {
+          "stock_id": "2059",
+          "stock_name": "川湖",
+          "shares_now": 1525976,
+          "shares_prev": 1523652,
+          "shares_delta": 2324
         }
-      ],
-      "changed": []
+      ]
     }
   }
 }
