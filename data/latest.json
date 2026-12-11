@@ -55,11 +55,11 @@
           "market": "TW"
         },
         {
-          "stock_id": "2383",
+          "stock_id": "\"2383\")",
           "stock_name": "台光電",
           "weight_pct": 1.32,
           "shares": 8057444,
-          "market": "TW"
+          "market": "OTHER"
         },
         {
           "stock_id": "2891",
@@ -209,11 +209,11 @@
           "market": "TW"
         },
         {
-          "stock_id": "\"2408\")",
+          "stock_id": "2408",
           "stock_name": "南亞科",
           "weight_pct": 0.48,
           "shares": 35817533,
-          "market": "OTHER"
+          "market": "TW"
         },
         {
           "stock_id": "6446",
@@ -2038,11 +2038,6 @@
           "shares": 369000
         },
         {
-          "etf": "0050",
-          "weight_pct": 1.32,
-          "shares": 8057444
-        },
-        {
           "etf": "00990A",
           "weight_pct": 0.88,
           "shares": 60000
@@ -2530,6 +2525,37 @@
       ]
     },
     {
+      "stock_id": "2408",
+      "stock_name": "南亞科",
+      "industry": "半導體業",
+      "tags": [
+        "記憶體",
+        "HBM"
+      ],
+      "held_by": [
+        {
+          "etf": "00980A",
+          "weight_pct": 2.19,
+          "shares": 1028000
+        },
+        {
+          "etf": "0050",
+          "weight_pct": 0.48,
+          "shares": 35817533
+        },
+        {
+          "etf": "00991A",
+          "weight_pct": 0.001,
+          "shares": 1000
+        },
+        {
+          "etf": "00981A",
+          "weight_pct": 0.0,
+          "shares": 1000
+        }
+      ]
+    },
+    {
       "stock_id": "2303",
       "stock_name": "聯電",
       "industry": "半導體業",
@@ -2829,32 +2855,6 @@
           "etf": "00981A",
           "weight_pct": 0.94,
           "shares": 206900
-        }
-      ]
-    },
-    {
-      "stock_id": "2408",
-      "stock_name": "南亞科",
-      "industry": "半導體業",
-      "tags": [
-        "記憶體",
-        "HBM"
-      ],
-      "held_by": [
-        {
-          "etf": "00980A",
-          "weight_pct": 2.19,
-          "shares": 1028000
-        },
-        {
-          "etf": "00991A",
-          "weight_pct": 0.001,
-          "shares": 1000
-        },
-        {
-          "etf": "00981A",
-          "weight_pct": 0.0,
-          "shares": 1000
         }
       ]
     },
