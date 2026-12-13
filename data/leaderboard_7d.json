@@ -1,7 +1,7 @@
 {
   "window_days": 7,
-  "as_of_today": "2026-12-13",
-  "as_of_baseline": "2026-12-06",
+  "as_of_today": "2026-12-14",
+  "as_of_baseline": "2026-12-07",
   "top_added": [
     {
       "stock_id": "3443",
@@ -13,7 +13,13 @@
       "stock_id": "2345",
       "stock_name": "智邦",
       "etf_count": 5,
-      "total_delta": 1.826
+      "total_delta": 2.123
+    },
+    {
+      "stock_id": "2330",
+      "stock_name": "台積電",
+      "etf_count": 6,
+      "total_delta": 1.914
     },
     {
       "stock_id": "8996",
@@ -22,24 +28,18 @@
       "total_delta": 1.74
     },
     {
-      "stock_id": "2330",
-      "stock_name": "台積電",
-      "etf_count": 6,
-      "total_delta": 1.678
-    },
-    {
       "stock_id": "3529",
       "stock_name": "力旺電子",
       "etf_count": 1,
-      "total_delta": 1.422
+      "total_delta": 1.532
     }
   ],
   "top_removed": [
     {
       "stock_id": "2059",
       "stock_name": "川湖",
-      "etf_count": 1,
-      "total_delta": -4.063
+      "etf_count": 2,
+      "total_delta": -3.915
     },
     {
       "stock_id": "3017",
@@ -48,22 +48,22 @@
       "total_delta": -2.896
     },
     {
+      "stock_id": "3665",
+      "stock_name": "貿聯-KY",
+      "etf_count": 3,
+      "total_delta": -2.497
+    },
+    {
       "stock_id": "6531",
       "stock_name": "愛普*",
       "etf_count": 1,
       "total_delta": -2.49
     },
     {
-      "stock_id": "3665",
-      "stock_name": "貿聯-KY",
+      "stock_id": "2308",
+      "stock_name": "台達電",
       "etf_count": 3,
-      "total_delta": -1.822
-    },
-    {
-      "stock_id": "3037",
-      "stock_name": "欣興",
-      "etf_count": 4,
-      "total_delta": -1.267
+      "total_delta": -2.403
     }
   ]
 }
