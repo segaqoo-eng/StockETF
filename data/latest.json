@@ -56,7 +56,7 @@
         },
         {
           "stock_id": "2383",
-          "stock_name": "\"台光電\")",
+          "stock_name": "台光電",
           "weight_pct": 1.26,
           "shares": 8070060,
           "market": "TW"
@@ -230,11 +230,11 @@
           "market": "TW"
         },
         {
-          "stock_id": "2408",
+          "stock_id": "\"2408\")",
           "stock_name": "南亞科",
           "weight_pct": 0.47,
           "shares": 35873475,
-          "market": "TW"
+          "market": "OTHER"
         },
         {
           "stock_id": "2301",
@@ -1209,7 +1209,8 @@
       "fund_meta": {
         "nav_total": 36654993287.0,
         "p_unit": 15.01,
-        "units_outstanding": 2442436000.0
+        "units_outstanding": 2442436000.0,
+        "as_of_date": "2026-12-14"
       }
     },
     {
@@ -1955,7 +1956,8 @@
       "fund_meta": {
         "nav_total": 36301000359.0,
         "p_unit": 11.5,
-        "units_outstanding": 3157955000.0
+        "units_outstanding": 3157955000.0,
+        "as_of_date": "2026-12-14"
       }
     }
   ],
@@ -2535,37 +2537,6 @@
       ]
     },
     {
-      "stock_id": "2408",
-      "stock_name": "南亞科",
-      "industry": "半導體業",
-      "tags": [
-        "記憶體",
-        "HBM"
-      ],
-      "held_by": [
-        {
-          "etf": "00980A",
-          "weight_pct": 2.19,
-          "shares": 1028000
-        },
-        {
-          "etf": "0050",
-          "weight_pct": 0.47,
-          "shares": 35873475
-        },
-        {
-          "etf": "00991A",
-          "weight_pct": 0.001,
-          "shares": 1000
-        },
-        {
-          "etf": "00981A",
-          "weight_pct": 0.0,
-          "shares": 1000
-        }
-      ]
-    },
-    {
       "stock_id": "3231",
       "stock_name": "緯創",
       "industry": "電腦及週邊設備業",
@@ -2835,6 +2806,32 @@
           "etf": "0050",
           "weight_pct": 0.63,
           "shares": 43777387
+        }
+      ]
+    },
+    {
+      "stock_id": "2408",
+      "stock_name": "南亞科",
+      "industry": "半導體業",
+      "tags": [
+        "記憶體",
+        "HBM"
+      ],
+      "held_by": [
+        {
+          "etf": "00980A",
+          "weight_pct": 2.19,
+          "shares": 1028000
+        },
+        {
+          "etf": "00991A",
+          "weight_pct": 0.001,
+          "shares": 1000
+        },
+        {
+          "etf": "00981A",
+          "weight_pct": 0.0,
+          "shares": 1000
         }
       ]
     },
