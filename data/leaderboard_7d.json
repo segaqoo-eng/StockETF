@@ -11,27 +11,27 @@
     },
     {
       "stock_id": "2345",
-      "stock_name": "智邦科技",
+      "stock_name": "智邦",
       "etf_count": 5,
       "total_delta": 2.808
     },
     {
       "stock_id": "3653",
-      "stock_name": "健策精密",
+      "stock_name": "健策",
       "etf_count": 3,
       "total_delta": 1.682
+    },
+    {
+      "stock_id": "2330",
+      "stock_name": "台積電",
+      "etf_count": 6,
+      "total_delta": 1.485
     },
     {
       "stock_id": "3529",
       "stock_name": "力旺電子",
       "etf_count": 1,
       "total_delta": 1.469
-    },
-    {
-      "stock_id": "3711",
-      "stock_name": "日月光投",
-      "etf_count": 3,
-      "total_delta": 1.39
     }
   ],
   "top_removed": [
@@ -43,19 +43,19 @@
     },
     {
       "stock_id": "6223",
-      "stock_name": "旺矽科技",
+      "stock_name": "旺矽",
       "etf_count": 4,
       "total_delta": -3.761
     },
     {
       "stock_id": "2454",
-      "stock_name": "聯發科技",
+      "stock_name": "聯發科",
       "etf_count": 4,
-      "total_delta": -3.218
+      "total_delta": -3.208
     },
     {
       "stock_id": "2308",
-      "stock_name": "台達電子",
+      "stock_name": "台達電",
       "etf_count": 3,
       "total_delta": -2.387
     },
