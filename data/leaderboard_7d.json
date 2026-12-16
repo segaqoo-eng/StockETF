@@ -1,37 +1,37 @@
 {
   "window_days": 7,
-  "as_of_today": "2026-12-15",
-  "as_of_baseline": "2026-12-08",
+  "as_of_today": "2026-12-16",
+  "as_of_baseline": "2026-12-09",
   "top_added": [
     {
-      "stock_id": "3661",
-      "stock_name": "世芯-KY",
-      "etf_count": 1,
-      "total_delta": 4.04
-    },
-    {
       "stock_id": "2345",
-      "stock_name": "智邦",
-      "etf_count": 5,
-      "total_delta": 2.808
-    },
-    {
-      "stock_id": "3653",
-      "stock_name": "健策",
-      "etf_count": 3,
-      "total_delta": 1.682
+      "stock_name": "智邦科技",
+      "etf_count": 4,
+      "total_delta": 4.049
     },
     {
       "stock_id": "2330",
-      "stock_name": "台積電",
+      "stock_name": "台灣積體",
       "etf_count": 6,
-      "total_delta": 1.485
+      "total_delta": 2.961
+    },
+    {
+      "stock_id": "3653",
+      "stock_name": "健策精密",
+      "etf_count": 2,
+      "total_delta": 1.665
     },
     {
       "stock_id": "3529",
       "stock_name": "力旺電子",
       "etf_count": 1,
-      "total_delta": 1.469
+      "total_delta": 1.616
+    },
+    {
+      "stock_id": "3711",
+      "stock_name": "日月光投",
+      "etf_count": 4,
+      "total_delta": 1.433
     }
   ],
   "top_removed": [
@@ -39,31 +39,31 @@
       "stock_id": "6531",
       "stock_name": "愛普*",
       "etf_count": 1,
-      "total_delta": -5.95
+      "total_delta": -5.8
     },
     {
-      "stock_id": "6223",
-      "stock_name": "旺矽",
-      "etf_count": 4,
-      "total_delta": -3.761
+      "stock_id": "2059",
+      "stock_name": "川湖科技",
+      "etf_count": 2,
+      "total_delta": -4.097
     },
     {
-      "stock_id": "2454",
-      "stock_name": "聯發科",
-      "etf_count": 4,
-      "total_delta": -3.208
-    },
-    {
-      "stock_id": "2308",
-      "stock_name": "台達電",
-      "etf_count": 3,
-      "total_delta": -2.387
+      "stock_id": "3017",
+      "stock_name": "奇鋐科技",
+      "etf_count": 5,
+      "total_delta": -2.779
     },
     {
       "stock_id": "3665",
       "stock_name": "貿聯-KY",
       "etf_count": 3,
-      "total_delta": -2.303
+      "total_delta": -2.486
+    },
+    {
+      "stock_id": "2368",
+      "stock_name": "金像電子",
+      "etf_count": 2,
+      "total_delta": -2.413
     }
   ]
 }
