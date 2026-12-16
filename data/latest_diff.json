@@ -3,6 +3,38 @@
   "as_of_baseline": "2026-12-15",
   "is_stale": false,
   "by_etf": {
+    "00982A": {
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
+    "00981A": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "stock_id": "3231",
+          "stock_name": "緯創",
+          "shares_now": 8461000,
+          "shares_prev": 14258000,
+          "shares_delta": -5797000
+        },
+        {
+          "stock_id": "4979",
+          "stock_name": "華星光",
+          "shares_now": 444000,
+          "shares_prev": 957000,
+          "shares_delta": -513000
+        },
+        {
+          "stock_id": "2454",
+          "stock_name": "聯發科",
+          "shares_now": 4793000,
+          "shares_prev": 5227000,
+          "shares_delta": -434000
+        }
+      ]
+    },
     "00991A": {
       "added": [
         {
@@ -121,43 +153,6 @@
         }
       ]
     },
-    "00990A": {
-      "added": [],
-      "removed": [],
-      "changed": []
-    },
-    "00982A": {
-      "added": [],
-      "removed": [],
-      "changed": []
-    },
-    "00981A": {
-      "added": [],
-      "removed": [],
-      "changed": [
-        {
-          "stock_id": "3231",
-          "stock_name": "緯創",
-          "shares_now": 8461000,
-          "shares_prev": 14258000,
-          "shares_delta": -5797000
-        },
-        {
-          "stock_id": "4979",
-          "stock_name": "華星光",
-          "shares_now": 444000,
-          "shares_prev": 957000,
-          "shares_delta": -513000
-        },
-        {
-          "stock_id": "2454",
-          "stock_name": "聯發科",
-          "shares_now": 4793000,
-          "shares_prev": 5227000,
-          "shares_delta": -434000
-        }
-      ]
-    },
     "00980A": {
       "added": [],
       "removed": [],
@@ -178,6 +173,11 @@
           "shares": 366000
         }
       ],
+      "changed": []
+    },
+    "00990A": {
+      "added": [],
+      "removed": [],
       "changed": []
     },
     "0050": {
