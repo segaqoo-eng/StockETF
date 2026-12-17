@@ -7,39 +7,39 @@
       "stock_id": "3661",
       "stock_name": "世芯-KY",
       "etf_count": 1,
-      "total_delta": 4.44
+      "total_delta": 4.12
+    },
+    {
+      "stock_id": "3653",
+      "stock_name": "健策精密",
+      "etf_count": 4,
+      "total_delta": 2.9
+    },
+    {
+      "stock_id": "2345",
+      "stock_name": "智邦",
+      "etf_count": 5,
+      "total_delta": 2.807
+    },
+    {
+      "stock_id": "3711",
+      "stock_name": "日月光投控",
+      "etf_count": 6,
+      "total_delta": 1.791
     },
     {
       "stock_id": "2454",
       "stock_name": "聯發科",
       "etf_count": 6,
-      "total_delta": 2.371
-    },
-    {
-      "stock_id": "2345",
-      "stock_name": "智邦",
-      "etf_count": 4,
-      "total_delta": 1.966
-    },
-    {
-      "stock_id": "3653",
-      "stock_name": "健策",
-      "etf_count": 3,
-      "total_delta": 1.92
-    },
-    {
-      "stock_id": "3711",
-      "stock_name": "日月光投控",
-      "etf_count": 3,
-      "total_delta": 1.428
+      "total_delta": 1.612
     }
   ],
   "top_removed": [
     {
       "stock_id": "3665",
       "stock_name": "貿聯-KY",
-      "etf_count": 3,
-      "total_delta": -7.51
+      "etf_count": 4,
+      "total_delta": -7.63
     },
     {
       "stock_id": "6531",
@@ -50,20 +50,20 @@
     {
       "stock_id": "2059",
       "stock_name": "川湖",
-      "etf_count": 2,
-      "total_delta": -4.012
+      "etf_count": 3,
+      "total_delta": -4.554
     },
     {
       "stock_id": "2368",
-      "stock_name": "金像電",
-      "etf_count": 2,
-      "total_delta": -2.202
+      "stock_name": "金像電子",
+      "etf_count": 3,
+      "total_delta": -2.422
     },
     {
-      "stock_id": "3017",
-      "stock_name": "奇鋐",
-      "etf_count": 3,
-      "total_delta": -2.13
+      "stock_id": "2308",
+      "stock_name": "台達電子",
+      "etf_count": 2,
+      "total_delta": -2.053
     }
   ]
 }
