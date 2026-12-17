@@ -3,6 +3,11 @@
   "as_of_baseline": "2026-12-16",
   "is_stale": false,
   "by_etf": {
+    "00982A": {
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
     "00992A": {
       "added": [
         {
@@ -21,11 +26,6 @@
       "changed": []
     },
     "00990A": {
-      "added": [],
-      "removed": [],
-      "changed": []
-    },
-    "00982A": {
       "added": [],
       "removed": [],
       "changed": []
@@ -74,17 +74,17 @@
           "shares_delta": 1600000
         },
         {
-          "stock_id": "2345",
-          "stock_name": "智邦科技",
-          "shares_now": 1400000,
-          "shares_prev": 1300000,
-          "shares_delta": 100000
-        },
-        {
           "stock_id": "2395",
           "stock_name": "研華股份",
           "shares_now": 600000,
           "shares_prev": 500000,
+          "shares_delta": 100000
+        },
+        {
+          "stock_id": "2345",
+          "stock_name": "智邦科技",
+          "shares_now": 1400000,
+          "shares_prev": 1300000,
           "shares_delta": 100000
         },
         {
@@ -107,33 +107,6 @@
           "shares_now": 175500,
           "shares_prev": 170500,
           "shares_delta": 5000
-        }
-      ]
-    },
-    "00980A": {
-      "added": [],
-      "removed": [],
-      "changed": [
-        {
-          "stock_id": "5904",
-          "stock_name": "寶雅國際",
-          "shares_now": 209500,
-          "shares_prev": 598500,
-          "shares_delta": -389000
-        },
-        {
-          "stock_id": "3026",
-          "stock_name": "禾伸堂企業",
-          "shares_now": 381000,
-          "shares_prev": 286000,
-          "shares_delta": 95000
-        },
-        {
-          "stock_id": "6669",
-          "stock_name": "緯穎科技服務",
-          "shares_now": 80105,
-          "shares_prev": 134105,
-          "shares_delta": -54000
         }
       ]
     },
@@ -490,6 +463,33 @@
           "shares_now": 1545436,
           "shares_prev": 1533788,
           "shares_delta": 11648
+        }
+      ]
+    },
+    "00980A": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "stock_id": "5904",
+          "stock_name": "寶雅國際",
+          "shares_now": 209500,
+          "shares_prev": 598500,
+          "shares_delta": -389000
+        },
+        {
+          "stock_id": "3026",
+          "stock_name": "禾伸堂企業",
+          "shares_now": 381000,
+          "shares_prev": 286000,
+          "shares_delta": 95000
+        },
+        {
+          "stock_id": "6669",
+          "stock_name": "緯穎科技服務",
+          "shares_now": 80105,
+          "shares_prev": 134105,
+          "shares_delta": -54000
         }
       ]
     },
