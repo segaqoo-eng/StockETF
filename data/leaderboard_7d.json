@@ -1,7 +1,7 @@
 {
   "window_days": 7,
-  "as_of_today": "2026-12-17",
-  "as_of_baseline": "2026-12-10",
+  "as_of_today": "2026-12-18",
+  "as_of_baseline": "2026-12-11",
   "top_added": [
     {
       "stock_id": "3661",
@@ -10,28 +10,28 @@
       "total_delta": 4.12
     },
     {
+      "stock_id": "2345",
+      "stock_name": "智邦科技",
+      "etf_count": 5,
+      "total_delta": 2.296
+    },
+    {
       "stock_id": "3653",
       "stock_name": "健策精密",
       "etf_count": 4,
-      "total_delta": 2.9
-    },
-    {
-      "stock_id": "2345",
-      "stock_name": "智邦",
-      "etf_count": 5,
-      "total_delta": 2.807
+      "total_delta": 2.21
     },
     {
       "stock_id": "3711",
-      "stock_name": "日月光投控",
-      "etf_count": 6,
-      "total_delta": 1.791
+      "stock_name": "日月光投",
+      "etf_count": 5,
+      "total_delta": 1.768
     },
     {
-      "stock_id": "2454",
-      "stock_name": "聯發科",
+      "stock_id": "2330",
+      "stock_name": "台灣積體",
       "etf_count": 6,
-      "total_delta": 1.612
+      "total_delta": 1.594
     }
   ],
   "top_removed": [
@@ -39,31 +39,31 @@
       "stock_id": "3665",
       "stock_name": "貿聯-KY",
       "etf_count": 4,
-      "total_delta": -7.63
+      "total_delta": -7.42
     },
     {
       "stock_id": "6531",
       "stock_name": "愛普*",
       "etf_count": 1,
-      "total_delta": -5.1
+      "total_delta": -4.01
     },
     {
-      "stock_id": "2059",
-      "stock_name": "川湖",
-      "etf_count": 3,
-      "total_delta": -4.554
+      "stock_id": "6223",
+      "stock_name": "旺矽科技",
+      "etf_count": 5,
+      "total_delta": -3.529
     },
     {
       "stock_id": "2368",
       "stock_name": "金像電子",
       "etf_count": 3,
-      "total_delta": -2.422
+      "total_delta": -2.272
     },
     {
       "stock_id": "2308",
       "stock_name": "台達電子",
       "etf_count": 2,
-      "total_delta": -2.053
+      "total_delta": -2.007
     }
   ]
 }
