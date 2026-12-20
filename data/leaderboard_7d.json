@@ -1,7 +1,7 @@
 {
   "window_days": 7,
-  "as_of_today": "2026-12-19",
-  "as_of_baseline": "2026-12-12",
+  "as_of_today": "2026-12-20",
+  "as_of_baseline": "2026-12-13",
   "top_added": [
     {
       "stock_id": "3661",
@@ -11,27 +11,27 @@
     },
     {
       "stock_id": "2345",
-      "stock_name": "智邦",
+      "stock_name": "智邦科技",
       "etf_count": 5,
-      "total_delta": 3.117
+      "total_delta": 3.258
     },
     {
       "stock_id": "3653",
-      "stock_name": "健策",
+      "stock_name": "健策精密",
       "etf_count": 3,
-      "total_delta": 2.44
-    },
-    {
-      "stock_id": "3711",
-      "stock_name": "日月光投控",
-      "etf_count": 5,
-      "total_delta": 2.271
+      "total_delta": 2.487
     },
     {
       "stock_id": "2454",
-      "stock_name": "聯發科",
+      "stock_name": "聯發科技",
       "etf_count": 7,
-      "total_delta": 2.222
+      "total_delta": 2.472
+    },
+    {
+      "stock_id": "3711",
+      "stock_name": "日月光投",
+      "etf_count": 5,
+      "total_delta": 2.314
     }
   ],
   "top_removed": [
@@ -43,9 +43,9 @@
     },
     {
       "stock_id": "6223",
-      "stock_name": "旺矽",
+      "stock_name": "旺矽科技",
       "etf_count": 5,
-      "total_delta": -3.824
+      "total_delta": -4.12
     },
     {
       "stock_id": "6531",
@@ -55,15 +55,15 @@
     },
     {
       "stock_id": "2368",
-      "stock_name": "金像電",
+      "stock_name": "金像電子",
       "etf_count": 2,
       "total_delta": -2.392
     },
     {
-      "stock_id": "2308",
-      "stock_name": "台達電",
+      "stock_id": "3189",
+      "stock_name": "景碩科技",
       "etf_count": 3,
-      "total_delta": -1.713
+      "total_delta": -1.875
     }
   ]
 }

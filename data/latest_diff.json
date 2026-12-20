@@ -1,9 +1,36 @@
 {
-  "as_of_today": "2026-12-19",
-  "as_of_baseline": "2026-12-18",
+  "as_of_today": "2026-12-20",
+  "as_of_baseline": "2026-12-19",
   "is_stale": false,
   "by_etf": {
-    "00981A": {
+    "00991A": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "stock_id": "2542",
+          "stock_name": "興富發建",
+          "shares_now": 2500000,
+          "shares_prev": 1000,
+          "shares_delta": 2499000
+        },
+        {
+          "stock_id": "2313",
+          "stock_name": "華通電腦",
+          "shares_now": 4500000,
+          "shares_prev": 3500000,
+          "shares_delta": 1000000
+        },
+        {
+          "stock_id": "3044",
+          "stock_name": "健鼎科技",
+          "shares_now": 250000,
+          "shares_prev": 1000,
+          "shares_delta": 249000
+        }
+      ]
+    },
+    "00992A": {
       "added": [],
       "removed": [],
       "changed": []
@@ -13,12 +40,7 @@
       "removed": [],
       "changed": []
     },
-    "00992A": {
-      "added": [],
-      "removed": [],
-      "changed": []
-    },
-    "00980A": {
+    "00981A": {
       "added": [],
       "removed": [],
       "changed": []
@@ -33,32 +55,10 @@
       "removed": [],
       "changed": []
     },
-    "00991A": {
+    "00980A": {
       "added": [],
       "removed": [],
-      "changed": [
-        {
-          "stock_id": "2542",
-          "stock_name": "興富發建",
-          "shares_now": 1000,
-          "shares_prev": 2500000,
-          "shares_delta": -2499000
-        },
-        {
-          "stock_id": "2313",
-          "stock_name": "華通電腦",
-          "shares_now": 3500000,
-          "shares_prev": 4500000,
-          "shares_delta": -1000000
-        },
-        {
-          "stock_id": "3044",
-          "stock_name": "健鼎科技",
-          "shares_now": 1000,
-          "shares_prev": 250000,
-          "shares_delta": -249000
-        }
-      ]
+      "changed": []
     }
   }
 }
