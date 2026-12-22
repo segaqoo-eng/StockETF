@@ -1223,8 +1223,7 @@
       "fund_meta": {
         "nav_total": 39040923747.0,
         "p_unit": 15.85,
-        "units_outstanding": 2462436000.0,
-        "as_of_date": "2026-12-22"
+        "units_outstanding": 2462436000.0
       }
     },
     {
@@ -1493,190 +1492,197 @@
         {
           "stock_id": "2330",
           "stock_name": "台灣積體",
-          "weight_pct": 16.777,
+          "weight_pct": 16.318,
           "shares": 4000000,
           "market": "TW"
         },
         {
           "stock_id": "2383",
           "stock_name": "台光電子",
-          "weight_pct": 9.612,
+          "weight_pct": 10.039,
           "shares": 1450000,
           "market": "TW"
         },
         {
           "stock_id": "2454",
           "stock_name": "聯發科技",
-          "weight_pct": 9.117,
+          "weight_pct": 8.898,
           "shares": 1250000,
           "market": "TW"
         },
         {
           "stock_id": "3017",
           "stock_name": "奇鋐科技",
-          "weight_pct": 8.254,
+          "weight_pct": 8.313,
           "shares": 1800000,
           "market": "TW"
         },
         {
           "stock_id": "3037",
           "stock_name": "欣興電子",
-          "weight_pct": 6.646,
+          "weight_pct": 7.018,
           "shares": 5800000,
           "market": "TW"
         },
         {
           "stock_id": "2059",
           "stock_name": "川湖科技",
-          "weight_pct": 5.883,
+          "weight_pct": 5.98,
           "shares": 550000,
           "market": "TW"
         },
         {
           "stock_id": "1303",
           "stock_name": "南亞塑膠",
-          "weight_pct": 5.602,
+          "weight_pct": 5.604,
           "shares": 15000000,
-          "market": "TW"
-        },
-        {
-          "stock_id": "3711",
-          "stock_name": "日月光投",
-          "weight_pct": 4.975,
-          "shares": 4800000,
           "market": "TW"
         },
         {
           "stock_id": "2345",
           "stock_name": "智邦科技",
-          "weight_pct": 4.707,
+          "weight_pct": 4.959,
           "shares": 1450000,
+          "market": "TW"
+        },
+        {
+          "stock_id": "3711",
+          "stock_name": "日月光投",
+          "weight_pct": 4.889,
+          "shares": 4800000,
           "market": "TW"
         },
         {
           "stock_id": "3653",
           "stock_name": "健策精密",
-          "weight_pct": 4.641,
+          "weight_pct": 4.657,
           "shares": 480000,
-          "market": "TW"
-        },
-        {
-          "stock_id": "5274",
-          "stock_name": "信驊科技",
-          "weight_pct": 4.049,
-          "shares": 175500,
           "market": "TW"
         },
         {
           "stock_id": "3189",
           "stock_name": "景碩科技",
-          "weight_pct": 3.847,
+          "weight_pct": 4.005,
           "shares": 5000000,
+          "market": "TW"
+        },
+        {
+          "stock_id": "5274",
+          "stock_name": "信驊科技",
+          "weight_pct": 3.877,
+          "shares": 175500,
           "market": "TW"
         },
         {
           "stock_id": "8046",
           "stock_name": "南亞電路",
-          "weight_pct": 3.478,
+          "weight_pct": 3.473,
           "shares": 3600000,
           "market": "TW"
         },
         {
           "stock_id": "6223",
           "stock_name": "旺矽科技",
-          "weight_pct": 3.222,
+          "weight_pct": 3.22,
           "shares": 500000,
           "market": "TW"
         },
         {
           "stock_id": "3529",
           "stock_name": "力旺電子",
-          "weight_pct": 2.755,
-          "shares": 350000,
+          "weight_pct": 2.127,
+          "shares": 300000,
           "market": "TW"
         },
         {
           "stock_id": "2313",
           "stock_name": "華通電腦",
-          "weight_pct": 1.947,
-          "shares": 5500000,
+          "weight_pct": 1.505,
+          "shares": 4500000,
           "market": "TW"
         },
         {
           "stock_id": "2395",
           "stock_name": "研華股份",
-          "weight_pct": 1.04,
+          "weight_pct": 1.03,
           "shares": 650000,
+          "market": "TW"
+        },
+        {
+          "stock_id": "6669",
+          "stock_name": "緯穎科技",
+          "weight_pct": 0.311,
+          "shares": 100000,
           "market": "TW"
         },
         {
           "stock_id": "3293",
           "stock_name": "鈊象電子",
-          "weight_pct": 0.308,
+          "weight_pct": 0.296,
           "shares": 190000,
           "market": "TW"
         },
         {
           "stock_id": "2603",
           "stock_name": "長榮海運",
-          "weight_pct": 0.304,
+          "weight_pct": 0.292,
           "shares": 600000,
           "market": "TW"
         },
         {
           "stock_id": "2618",
           "stock_name": "長榮航空",
-          "weight_pct": 0.274,
+          "weight_pct": 0.266,
           "shares": 3000000,
           "market": "TW"
         },
         {
           "stock_id": "2404",
           "stock_name": "漢唐集成",
-          "weight_pct": 0.273,
+          "weight_pct": 0.264,
           "shares": 150000,
           "market": "TW"
         },
         {
           "stock_id": "3044",
           "stock_name": "健鼎科技",
-          "weight_pct": 0.245,
+          "weight_pct": 0.243,
           "shares": 250000,
           "market": "TW"
         },
         {
           "stock_id": "1477",
           "stock_name": "聚陽實業",
-          "weight_pct": 0.233,
+          "weight_pct": 0.217,
           "shares": 400000,
           "market": "TW"
         },
         {
           "stock_id": "1476",
           "stock_name": "儒鴻企業",
-          "weight_pct": 0.209,
+          "weight_pct": 0.196,
           "shares": 270000,
           "market": "TW"
         },
         {
           "stock_id": "2542",
           "stock_name": "興富發建",
-          "weight_pct": 0.186,
+          "weight_pct": 0.179,
           "shares": 2500000,
-          "market": "TW"
-        },
-        {
-          "stock_id": "6669",
-          "stock_name": "緯穎科技",
-          "weight_pct": 0.003,
-          "shares": 1000,
           "market": "TW"
         },
         {
           "stock_id": "6446",
           "stock_name": "藥華醫藥",
-          "weight_pct": 0.003,
+          "weight_pct": 0.002,
           "shares": 1000,
+          "market": "TW"
+        },
+        {
+          "stock_id": "2382",
+          "stock_name": "廣達電腦",
+          "weight_pct": 0.002,
+          "shares": 4000,
           "market": "TW"
         },
         {
@@ -1691,13 +1697,6 @@
           "stock_name": "鴻海精密",
           "weight_pct": 0.002,
           "shares": 5000,
-          "market": "TW"
-        },
-        {
-          "stock_id": "2382",
-          "stock_name": "廣達電腦",
-          "weight_pct": 0.002,
-          "shares": 4000,
           "market": "TW"
         },
         {
@@ -1764,6 +1763,13 @@
           "market": "TW"
         },
         {
+          "stock_id": "2912",
+          "stock_name": "統一超商",
+          "weight_pct": 0.0,
+          "shares": 1000,
+          "market": "TW"
+        },
+        {
           "stock_id": "2474",
           "stock_name": "可成科技",
           "weight_pct": 0.0,
@@ -1778,13 +1784,6 @@
           "market": "TW"
         },
         {
-          "stock_id": "2912",
-          "stock_name": "統一超商",
-          "weight_pct": 0.0,
-          "shares": 1000,
-          "market": "TW"
-        },
-        {
           "stock_id": "3005",
           "stock_name": "神基控股",
           "weight_pct": 0.0,
@@ -1792,8 +1791,8 @@
           "market": "TW"
         },
         {
-          "stock_id": "2615",
-          "stock_name": "萬海航運",
+          "stock_id": "3045",
+          "stock_name": "台灣大哥",
           "weight_pct": 0.0,
           "shares": 1000,
           "market": "TW"
@@ -1806,8 +1805,8 @@
           "market": "TW"
         },
         {
-          "stock_id": "3045",
-          "stock_name": "台灣大哥",
+          "stock_id": "2615",
+          "stock_name": "萬海航運",
           "weight_pct": 0.0,
           "shares": 1000,
           "market": "TW"
@@ -1843,10 +1842,10 @@
       ],
       "url": "https://www.fhtrust.com.tw/ETF/etf_detail/ETF23",
       "fund_meta": {
-        "as_of_date": "2026-12-22",
-        "nav_total": 51140077197.0,
+        "as_of_date": "2026-12-21",
+        "nav_total": 53804668752.0,
         "units_outstanding": 4560916000.0,
-        "p_unit": 11.21
+        "p_unit": 11.8
       }
     },
     {
@@ -1935,8 +1934,7 @@
       "fund_meta": {
         "nav_total": 37715659831.0,
         "p_unit": 11.65,
-        "units_outstanding": 3237955000.0,
-        "as_of_date": "2026-12-22"
+        "units_outstanding": 3237955000.0
       }
     }
   ],
@@ -1963,7 +1961,7 @@
         },
         {
           "etf": "00991A",
-          "weight_pct": 16.777,
+          "weight_pct": 16.318,
           "shares": 4000000
         },
         {
@@ -2005,7 +2003,7 @@
         },
         {
           "etf": "00991A",
-          "weight_pct": 9.117,
+          "weight_pct": 8.898,
           "shares": 1250000
         },
         {
@@ -2047,7 +2045,7 @@
       "held_by": [
         {
           "etf": "00991A",
-          "weight_pct": 9.612,
+          "weight_pct": 10.039,
           "shares": 1450000
         },
         {
@@ -2089,7 +2087,7 @@
       "held_by": [
         {
           "etf": "00991A",
-          "weight_pct": 8.254,
+          "weight_pct": 8.313,
           "shares": 1800000
         },
         {
@@ -2130,7 +2128,7 @@
       "held_by": [
         {
           "etf": "00991A",
-          "weight_pct": 6.646,
+          "weight_pct": 7.018,
           "shares": 5800000
         },
         {
@@ -2177,7 +2175,7 @@
         },
         {
           "etf": "00991A",
-          "weight_pct": 4.707,
+          "weight_pct": 4.959,
           "shares": 1450000
         },
         {
@@ -2244,7 +2242,7 @@
         },
         {
           "etf": "00991A",
-          "weight_pct": 4.975,
+          "weight_pct": 4.889,
           "shares": 4800000
         },
         {
@@ -2306,7 +2304,7 @@
         },
         {
           "etf": "00991A",
-          "weight_pct": 4.641,
+          "weight_pct": 4.657,
           "shares": 480000
         },
         {
@@ -2438,8 +2436,8 @@
         },
         {
           "etf": "00991A",
-          "weight_pct": 0.003,
-          "shares": 1000
+          "weight_pct": 0.311,
+          "shares": 100000
         }
       ]
     },
@@ -2547,7 +2545,7 @@
       "held_by": [
         {
           "etf": "00991A",
-          "weight_pct": 5.883,
+          "weight_pct": 5.98,
           "shares": 550000
         },
         {
@@ -2570,7 +2568,7 @@
       "held_by": [
         {
           "etf": "00991A",
-          "weight_pct": 5.602,
+          "weight_pct": 5.604,
           "shares": 15000000
         },
         {
@@ -2597,7 +2595,7 @@
       "held_by": [
         {
           "etf": "00991A",
-          "weight_pct": 4.049,
+          "weight_pct": 3.877,
           "shares": 175500
         },
         {
@@ -2628,7 +2626,7 @@
         },
         {
           "etf": "00991A",
-          "weight_pct": 3.222,
+          "weight_pct": 3.22,
           "shares": 500000
         },
         {
@@ -2648,7 +2646,7 @@
       "held_by": [
         {
           "etf": "00991A",
-          "weight_pct": 3.478,
+          "weight_pct": 3.473,
           "shares": 3600000
         },
         {
@@ -2817,34 +2815,13 @@
       "held_by": [
         {
           "etf": "00991A",
-          "weight_pct": 3.847,
+          "weight_pct": 4.005,
           "shares": 5000000
         },
         {
           "etf": "00980A",
           "weight_pct": 1.11,
           "shares": 410000
-        }
-      ]
-    },
-    {
-      "stock_id": "3529",
-      "stock_name": "力旺",
-      "industry": "半導體業",
-      "tags": [
-        "記憶體",
-        "IC設計"
-      ],
-      "held_by": [
-        {
-          "etf": "00991A",
-          "weight_pct": 2.755,
-          "shares": 350000
-        },
-        {
-          "etf": "00980A",
-          "weight_pct": 1.08,
-          "shares": 39000
         }
       ]
     },
@@ -2863,28 +2840,29 @@
         },
         {
           "etf": "00991A",
-          "weight_pct": 0.245,
+          "weight_pct": 0.243,
           "shares": 250000
         }
       ]
     },
     {
-      "stock_id": "2313",
-      "stock_name": "華通",
-      "industry": "電子零組件業",
+      "stock_id": "3529",
+      "stock_name": "力旺",
+      "industry": "半導體業",
       "tags": [
-        "PCB"
+        "記憶體",
+        "IC設計"
       ],
       "held_by": [
         {
           "etf": "00991A",
-          "weight_pct": 1.947,
-          "shares": 5500000
+          "weight_pct": 2.127,
+          "shares": 300000
         },
         {
-          "etf": "00981A",
-          "weight_pct": 0.04,
-          "shares": 501000
+          "etf": "00980A",
+          "weight_pct": 1.08,
+          "shares": 39000
         }
       ]
     },
@@ -2905,6 +2883,26 @@
           "etf": "00980A",
           "weight_pct": 1.23,
           "shares": 314000
+        }
+      ]
+    },
+    {
+      "stock_id": "2313",
+      "stock_name": "華通",
+      "industry": "電子零組件業",
+      "tags": [
+        "PCB"
+      ],
+      "held_by": [
+        {
+          "etf": "00991A",
+          "weight_pct": 1.505,
+          "shares": 4500000
+        },
+        {
+          "etf": "00981A",
+          "weight_pct": 0.04,
+          "shares": 501000
         }
       ]
     },
@@ -3014,7 +3012,7 @@
       "held_by": [
         {
           "etf": "00991A",
-          "weight_pct": 1.04,
+          "weight_pct": 1.03,
           "shares": 650000
         },
         {
@@ -3158,7 +3156,7 @@
         },
         {
           "etf": "00991A",
-          "weight_pct": 0.308,
+          "weight_pct": 0.296,
           "shares": 190000
         }
       ]
@@ -3196,7 +3194,7 @@
         },
         {
           "etf": "00991A",
-          "weight_pct": 0.003,
+          "weight_pct": 0.002,
           "shares": 1000
         }
       ]
@@ -3272,7 +3270,7 @@
         },
         {
           "etf": "00991A",
-          "weight_pct": 0.304,
+          "weight_pct": 0.292,
           "shares": 600000
         }
       ]
@@ -3290,7 +3288,7 @@
         },
         {
           "etf": "00991A",
-          "weight_pct": 0.274,
+          "weight_pct": 0.266,
           "shares": 3000000
         }
       ]
@@ -3709,7 +3707,7 @@
       "held_by": [
         {
           "etf": "00991A",
-          "weight_pct": 0.273,
+          "weight_pct": 0.264,
           "shares": 150000
         }
       ]
@@ -3722,7 +3720,7 @@
       "held_by": [
         {
           "etf": "00991A",
-          "weight_pct": 0.233,
+          "weight_pct": 0.217,
           "shares": 400000
         }
       ]
@@ -3735,7 +3733,7 @@
       "held_by": [
         {
           "etf": "00991A",
-          "weight_pct": 0.209,
+          "weight_pct": 0.196,
           "shares": 270000
         }
       ]
@@ -3748,7 +3746,7 @@
       "held_by": [
         {
           "etf": "00991A",
-          "weight_pct": 0.186,
+          "weight_pct": 0.179,
           "shares": 2500000
         }
       ]
@@ -3995,8 +3993,8 @@
       ]
     },
     {
-      "stock_id": "2474",
-      "stock_name": "可成科技",
+      "stock_id": "2912",
+      "stock_name": "統一超商",
       "industry": "",
       "tags": [],
       "held_by": [
@@ -4008,8 +4006,8 @@
       ]
     },
     {
-      "stock_id": "2912",
-      "stock_name": "統一超商",
+      "stock_id": "2474",
+      "stock_name": "可成科技",
       "industry": "",
       "tags": [],
       "held_by": [
