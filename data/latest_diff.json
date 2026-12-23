@@ -3,6 +3,86 @@
   "as_of_baseline": "2026-12-22",
   "is_stale": false,
   "by_etf": {
+    "00982A": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "stock_id": "2316",
+          "stock_name": "楠梓電",
+          "shares_now": 8170000,
+          "shares_prev": 6870000,
+          "shares_delta": 1300000
+        }
+      ]
+    },
+    "00990A": {
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
+    "00991A": {
+      "added": [],
+      "removed": [],
+      "changed": [
+        {
+          "stock_id": "8046",
+          "stock_name": "南亞電路",
+          "shares_now": 3000000,
+          "shares_prev": 3600000,
+          "shares_delta": -600000
+        },
+        {
+          "stock_id": "3529",
+          "stock_name": "力旺電子",
+          "shares_now": 370000,
+          "shares_prev": 350000,
+          "shares_delta": 20000
+        }
+      ]
+    },
+    "00981A": {
+      "added": [
+        {
+          "stock_id": "2455",
+          "stock_name": "全新",
+          "shares": 200000
+        }
+      ],
+      "removed": [
+        {
+          "stock_id": "8358",
+          "stock_name": "金居",
+          "shares": 354000
+        }
+      ],
+      "changed": [
+        {
+          "stock_id": "3596",
+          "stock_name": "智易",
+          "shares_now": 400000,
+          "shares_prev": 300000,
+          "shares_delta": 100000
+        },
+        {
+          "stock_id": "2345",
+          "stock_name": "智邦",
+          "shares_now": 8132000,
+          "shares_prev": 8212000,
+          "shares_delta": -80000
+        }
+      ]
+    },
+    "00992A": {
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
+    "00980A": {
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
     "0050": {
       "added": [],
       "removed": [
@@ -355,86 +435,6 @@
           "shares_now": 1549676,
           "shares_prev": 1548612,
           "shares_delta": 1064
-        }
-      ]
-    },
-    "00980A": {
-      "added": [],
-      "removed": [],
-      "changed": []
-    },
-    "00991A": {
-      "added": [],
-      "removed": [],
-      "changed": [
-        {
-          "stock_id": "8046",
-          "stock_name": "南亞電路",
-          "shares_now": 3000000,
-          "shares_prev": 3600000,
-          "shares_delta": -600000
-        },
-        {
-          "stock_id": "3529",
-          "stock_name": "力旺電子",
-          "shares_now": 370000,
-          "shares_prev": 350000,
-          "shares_delta": 20000
-        }
-      ]
-    },
-    "00982A": {
-      "added": [],
-      "removed": [],
-      "changed": [
-        {
-          "stock_id": "2316",
-          "stock_name": "楠梓電",
-          "shares_now": 8170000,
-          "shares_prev": 6870000,
-          "shares_delta": 1300000
-        }
-      ]
-    },
-    "00992A": {
-      "added": [],
-      "removed": [],
-      "changed": []
-    },
-    "00990A": {
-      "added": [],
-      "removed": [],
-      "changed": []
-    },
-    "00981A": {
-      "added": [
-        {
-          "stock_id": "2455",
-          "stock_name": "全新",
-          "shares": 200000
-        }
-      ],
-      "removed": [
-        {
-          "stock_id": "8358",
-          "stock_name": "金居",
-          "shares": 354000
-        }
-      ],
-      "changed": [
-        {
-          "stock_id": "3596",
-          "stock_name": "智易",
-          "shares_now": 400000,
-          "shares_prev": 300000,
-          "shares_delta": 100000
-        },
-        {
-          "stock_id": "2345",
-          "stock_name": "智邦",
-          "shares_now": 8132000,
-          "shares_prev": 8212000,
-          "shares_delta": -80000
         }
       ]
     }
