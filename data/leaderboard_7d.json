@@ -5,15 +5,15 @@
   "top_added": [
     {
       "stock_id": "2330",
-      "stock_name": "台灣積體",
-      "etf_count": 6,
-      "total_delta": 5.967
+      "stock_name": "台積電",
+      "etf_count": 7,
+      "total_delta": 6.721
     },
     {
       "stock_id": "2316",
       "stock_name": "楠梓電",
       "etf_count": 1,
-      "total_delta": 3.16
+      "total_delta": 3.58
     },
     {
       "stock_id": "5536",
@@ -23,47 +23,47 @@
     },
     {
       "stock_id": "2454",
-      "stock_name": "聯發科技",
-      "etf_count": 5,
-      "total_delta": 2.542
+      "stock_name": "聯發科",
+      "etf_count": 7,
+      "total_delta": 1.618
     },
     {
-      "stock_id": "6669",
-      "stock_name": "緯穎科技",
+      "stock_id": "3529",
+      "stock_name": "力旺電子",
       "etf_count": 2,
-      "total_delta": 1.174
+      "total_delta": 1.339
     }
   ],
   "top_removed": [
     {
-      "stock_id": "2383",
-      "stock_name": "台光電子",
-      "etf_count": 6,
-      "total_delta": -6.068
-    },
-    {
       "stock_id": "6223",
       "stock_name": "旺矽科技",
       "etf_count": 4,
-      "total_delta": -4.939
+      "total_delta": -5.328
+    },
+    {
+      "stock_id": "2383",
+      "stock_name": "台光電",
+      "etf_count": 6,
+      "total_delta": -4.973
     },
     {
       "stock_id": "3711",
-      "stock_name": "日月光投",
+      "stock_name": "日月光投資控股",
       "etf_count": 5,
-      "total_delta": -2.098
-    },
-    {
-      "stock_id": "3017",
-      "stock_name": "奇鋐科技",
-      "etf_count": 6,
-      "total_delta": -1.965
+      "total_delta": -2.118
     },
     {
       "stock_id": "3037",
-      "stock_name": "欣興電子",
-      "etf_count": 4,
-      "total_delta": -1.779
+      "stock_name": "欣興",
+      "etf_count": 5,
+      "total_delta": -1.876
+    },
+    {
+      "stock_id": "3189",
+      "stock_name": "景碩科技",
+      "etf_count": 3,
+      "total_delta": -1.306
     }
   ]
 }
